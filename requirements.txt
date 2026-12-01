@@ -1,0 +1,10 @@
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+plotly==7.2.0
+SQLAlchemy==2.1.9
+pymssql==2.4.6
+requests==2.34.2
+scikit-learn==1.9.1
+mlxtend==0.25.0
+matplotlib==3.11.2
