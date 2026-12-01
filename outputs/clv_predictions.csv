@@ -1,0 +1,401 @@
+STUDENT_ID,PREDICTED_CLV,ACTUAL_CLV,CLV_SEGMENT,PREMIUM_MEMBER,YEAR_IN_SCHOOL,BUDGET_RANGE
+9,578.97,1045.0,High,N,Sophomore,Under $5k
+286,575.52,3005.0,High,Y,Sophomore,$20k+
+389,565.08,1650.0,High,Y,Sophomore,$20k+
+261,563.01,1005.0,High,Y,Junior,$10k-20k
+153,558.6,1975.0,High,Y,Senior,$10k-20k
+214,556.1,1755.0,High,N,Sophomore,$10k-20k
+130,555.39,1350.0,High,Y,Sophomore,$5k-10k
+167,555.11,1335.0,High,Y,Sophomore,$5k-10k
+131,549.9,2315.0,High,N,Junior,$5k-10k
+171,549.54,1620.0,High,Y,Senior,$10k-20k
+216,538.29,1505.0,High,Y,Sophomore,$10k-20k
+110,537.12,2225.0,High,N,Sophomore,Under $5k
+5,526.4,1975.0,High,N,Junior,Under $5k
+354,523.41,1225.0,High,N,Junior,$5k-10k
+228,510.93,1600.0,High,N,Senior,$10k-20k
+36,503.79,1265.0,High,N,Sophomore,$10k-20k
+14,498.59,870.0,High,Y,Sophomore,Under $5k
+80,497.29,645.0,High,N,Junior,$10k-20k
+114,496.63,2065.0,High,N,Junior,Under $5k
+198,493.38,1390.0,High,N,Senior,$20k+
+366,466.23,2135.0,High,Y,Junior,$5k-10k
+376,448.44,1015.0,High,Y,Junior,$5k-10k
+35,440.59,1380.0,High,N,Sophomore,$10k-20k
+168,415.52,650.0,High,N,Sophomore,Under $5k
+285,394.8,320.0,High,Y,Senior,$10k-20k
+11,380.49,1155.0,High,Y,Junior,$5k-10k
+136,370.85,1105.0,High,Y,Senior,$5k-10k
+270,342.32,445.0,High,Y,Sophomore,$10k-20k
+374,339.8,875.0,High,Y,Junior,$10k-20k
+348,330.49,845.0,High,N,Junior,$10k-20k
+184,325.22,415.0,High,N,Senior,$5k-10k
+340,306.32,1085.0,High,Y,Junior,$5k-10k
+385,301.82,985.0,High,Y,Junior,$20k+
+299,301.56,360.0,High,N,Senior,Under $5k
+187,300.99,2220.0,High,N,Graduate,Under $5k
+57,295.82,800.0,High,Y,Graduate,Under $5k
+322,291.1,685.0,High,N,Freshman,$10k-20k
+371,286.24,1100.0,High,N,Freshman,$10k-20k
+313,286.05,465.0,High,N,Junior,$20k+
+162,280.19,1000.0,High,Y,Junior,$10k-20k
+345,278.45,95.0,High,N,Senior,$5k-10k
+326,272.67,725.0,High,N,Sophomore,$10k-20k
+150,263.86,1255.0,High,N,Sophomore,$20k+
+233,260.32,1215.0,High,Y,Junior,$10k-20k
+397,258.79,890.0,High,Y,Sophomore,$10k-20k
+287,256.36,685.0,High,Y,Graduate,$5k-10k
+31,253.34,905.0,High,N,Sophomore,$20k+
+163,246.24,555.0,High,N,Senior,$20k+
+273,246.17,1000.0,High,N,Sophomore,$10k-20k
+305,244.74,970.0,High,N,Sophomore,Under $5k
+225,243.61,190.0,High,N,Graduate,$20k+
+87,227.38,985.0,High,N,Junior,$10k-20k
+332,217.46,495.0,High,N,Junior,$20k+
+23,214.76,390.0,High,N,Sophomore,$10k-20k
+151,212.73,1280.0,High,Y,Junior,Under $5k
+223,210.33,615.0,High,N,Junior,$10k-20k
+50,208.97,855.0,High,N,Senior,$20k+
+70,206.93,330.0,High,Y,Senior,Under $5k
+259,206.15,665.0,High,N,Sophomore,$5k-10k
+176,199.92,850.0,High,N,Sophomore,$5k-10k
+20,198.42,395.0,High,N,Junior,$10k-20k
+135,198.26,350.0,High,N,Sophomore,$5k-10k
+27,197.48,760.0,High,Y,Graduate,Under $5k
+77,193.76,355.0,High,N,Sophomore,$10k-20k
+146,192.81,1070.0,High,Y,Freshman,$5k-10k
+195,191.03,465.0,High,N,Freshman,$10k-20k
+246,189.84,220.0,High,Y,Senior,$5k-10k
+178,189.66,270.0,High,Y,Senior,$10k-20k
+74,187.63,720.0,High,N,Senior,$20k+
+113,182.8,490.0,High,Y,Sophomore,$10k-20k
+335,181.73,315.0,High,Y,Sophomore,$10k-20k
+137,180.42,465.0,High,N,Senior,$20k+
+73,180.27,510.0,High,N,Junior,$20k+
+6,176.04,1025.0,High,Y,Sophomore,$5k-10k
+38,172.41,365.0,High,Y,Senior,$10k-20k
+39,171.77,280.0,High,N,Junior,Under $5k
+133,171.65,285.0,High,N,Junior,$20k+
+109,168.49,505.0,High,N,Junior,$5k-10k
+18,167.88,765.0,High,N,Sophomore,$5k-10k
+342,166.38,370.0,High,N,Junior,$20k+
+221,166.07,395.0,High,Y,Sophomore,$10k-20k
+349,161.33,0.0,High,N,Freshman,Under $5k
+155,158.38,515.0,High,N,Junior,$10k-20k
+280,157.86,455.0,High,N,Junior,$20k+
+325,157.21,165.0,High,N,Graduate,$10k-20k
+304,155.41,95.0,High,N,Junior,$5k-10k
+227,153.93,655.0,High,N,Freshman,Under $5k
+208,153.27,315.0,High,N,Freshman,$5k-10k
+160,151.9,375.0,High,Y,Sophomore,$10k-20k
+166,151.78,365.0,High,Y,Sophomore,Under $5k
+10,150.52,535.0,High,N,Sophomore,Under $5k
+264,148.19,190.0,High,Y,Senior,$5k-10k
+398,145.48,255.0,High,N,Sophomore,$10k-20k
+394,144.3,330.0,High,N,Junior,$20k+
+111,142.45,105.0,High,Y,Junior,Under $5k
+193,141.73,120.0,High,Y,Sophomore,$10k-20k
+179,141.01,415.0,High,N,Graduate,$10k-20k
+226,140.33,235.0,High,Y,Graduate,$20k+
+255,140.31,320.0,High,Y,Freshman,$5k-10k
+15,138.55,605.0,High,N,Graduate,$5k-10k
+126,137.98,690.0,High,Y,Sophomore,$10k-20k
+333,136.52,910.0,High,N,Junior,Under $5k
+181,132.61,130.0,High,N,Senior,$10k-20k
+67,129.55,95.0,High,N,Junior,Under $5k
+149,129.44,60.0,High,N,Freshman,$20k+
+158,127.83,105.0,High,N,Freshman,$10k-20k
+360,124.37,370.0,High,N,Graduate,$10k-20k
+93,123.82,95.0,High,N,Sophomore,Under $5k
+186,123.72,545.0,High,Y,Sophomore,$5k-10k
+318,123.65,190.0,High,N,Senior,$10k-20k
+302,121.58,95.0,High,N,Sophomore,$5k-10k
+19,121.07,395.0,High,N,Graduate,Under $5k
+197,120.76,330.0,High,Y,Senior,$5k-10k
+361,120.43,270.0,High,Y,Graduate,$10k-20k
+56,119.8,460.0,High,N,Junior,$5k-10k
+327,119.77,260.0,High,N,Senior,$5k-10k
+365,117.53,335.0,High,Y,Junior,$10k-20k
+40,116.69,155.0,High,N,Junior,$5k-10k
+230,116.21,760.0,High,N,Junior,$10k-20k
+156,114.65,320.0,High,Y,Senior,Under $5k
+298,114.5,395.0,High,N,Senior,$5k-10k
+98,113.02,335.0,High,N,Sophomore,$10k-20k
+269,112.37,500.0,High,N,Sophomore,$10k-20k
+272,111.24,425.0,High,Y,Freshman,$5k-10k
+309,107.74,60.0,High,N,Sophomore,$20k+
+224,107.55,285.0,High,N,Junior,$5k-10k
+346,104.91,395.0,High,N,Junior,$5k-10k
+241,104.5,335.0,High,Y,Graduate,Under $5k
+91,102.14,590.0,High,N,Sophomore,$20k+
+347,101.24,35.0,High,Y,Freshman,$5k-10k
+128,100.33,60.0,High,N,Senior,$5k-10k
+106,100.24,35.0,High,N,Graduate,$10k-20k
+242,95.66,285.0,High,N,Senior,$10k-20k
+105,94.91,405.0,Medium,Y,Junior,$10k-20k
+278,94.52,385.0,Medium,N,Sophomore,$5k-10k
+117,94.47,190.0,Medium,N,Junior,$20k+
+124,94.14,35.0,Medium,N,Senior,Under $5k
+189,93.22,35.0,Medium,N,Junior,$10k-20k
+65,89.46,0.0,Medium,N,Sophomore,Under $5k
+284,88.93,35.0,Medium,N,Sophomore,$5k-10k
+323,88.82,250.0,Medium,N,Sophomore,$5k-10k
+177,88.33,295.0,Medium,Y,Freshman,$20k+
+351,87.66,370.0,Medium,N,Senior,Under $5k
+356,87.58,320.0,Medium,Y,Senior,$5k-10k
+266,87.32,0.0,Medium,N,Junior,$5k-10k
+141,87.15,335.0,Medium,N,Sophomore,$10k-20k
+76,86.42,70.0,Medium,N,Junior,$5k-10k
+235,86.23,35.0,Medium,N,Junior,$20k+
+125,86.0,95.0,Medium,N,Graduate,Under $5k
+174,85.62,35.0,Medium,N,Junior,$10k-20k
+300,85.6,335.0,Medium,N,Senior,Under $5k
+321,84.45,35.0,Medium,N,Junior,Under $5k
+355,83.62,130.0,Medium,N,Junior,$5k-10k
+251,83.49,95.0,Medium,N,Senior,Under $5k
+203,82.31,370.0,Medium,N,Senior,$5k-10k
+101,82.07,60.0,Medium,N,Graduate,$10k-20k
+378,82.07,0.0,Medium,N,Junior,$10k-20k
+89,82.05,270.0,Medium,Y,Sophomore,Under $5k
+362,81.54,0.0,Medium,N,Sophomore,$10k-20k
+311,81.22,35.0,Medium,Y,Senior,$5k-10k
+183,80.91,370.0,Medium,N,Freshman,$5k-10k
+68,80.84,60.0,Medium,N,Graduate,$5k-10k
+256,80.47,35.0,Medium,Y,Junior,$5k-10k
+209,79.99,0.0,Medium,N,Sophomore,$20k+
+301,78.89,95.0,Medium,N,Sophomore,Under $5k
+271,78.49,70.0,Medium,N,Junior,$20k+
+238,78.06,60.0,Medium,N,Junior,Under $5k
+237,77.65,320.0,Medium,Y,Graduate,$5k-10k
+377,77.51,0.0,Medium,N,Graduate,$20k+
+306,77.41,70.0,Medium,Y,Graduate,$10k-20k
+212,77.25,200.0,Medium,N,Graduate,$20k+
+1,77.08,295.0,Medium,N,Junior,$5k-10k
+13,76.95,0.0,Medium,Y,Junior,$5k-10k
+170,76.64,345.0,Medium,N,Sophomore,$10k-20k
+121,76.4,0.0,Medium,N,Freshman,$5k-10k
+388,76.13,70.0,Medium,N,Junior,$5k-10k
+161,76.11,60.0,Medium,Y,Graduate,$10k-20k
+281,76.02,390.0,Medium,N,Junior,$20k+
+380,75.8,180.0,Medium,N,Junior,$5k-10k
+86,75.11,0.0,Medium,N,Junior,$5k-10k
+381,74.13,35.0,Medium,N,Sophomore,$5k-10k
+47,73.81,250.0,Medium,N,Junior,$10k-20k
+275,73.71,210.0,Medium,Y,Sophomore,$5k-10k
+145,73.6,35.0,Medium,Y,Junior,$10k-20k
+12,73.59,335.0,Medium,Y,Junior,$20k+
+263,73.43,35.0,Medium,Y,Sophomore,$5k-10k
+292,72.82,0.0,Medium,Y,Graduate,$5k-10k
+247,72.37,35.0,Medium,Y,Senior,$10k-20k
+52,72.06,95.0,Medium,Y,Junior,Under $5k
+199,71.99,185.0,Medium,N,Freshman,$5k-10k
+320,71.42,60.0,Medium,Y,Junior,$5k-10k
+200,71.3,185.0,Medium,N,Junior,$10k-20k
+3,70.8,235.0,Medium,N,Senior,$5k-10k
+250,70.77,70.0,Medium,N,Freshman,$5k-10k
+303,70.27,60.0,Medium,Y,Senior,$5k-10k
+295,70.15,35.0,Medium,Y,Freshman,$5k-10k
+84,69.65,270.0,Medium,N,Graduate,Under $5k
+213,69.22,0.0,Medium,Y,Junior,$20k+
+55,68.18,0.0,Medium,N,Sophomore,$5k-10k
+108,67.85,0.0,Medium,N,Sophomore,$10k-20k
+316,67.57,360.0,Medium,N,Senior,$10k-20k
+58,66.54,0.0,Medium,N,Freshman,$20k+
+66,66.23,120.0,Medium,N,Senior,$10k-20k
+274,65.25,60.0,Medium,N,Freshman,$5k-10k
+49,64.74,35.0,Medium,N,Sophomore,$5k-10k
+129,63.46,0.0,Medium,N,Senior,$20k+
+69,63.31,0.0,Medium,N,Junior,$20k+
+319,62.91,35.0,Medium,N,Junior,$20k+
+92,62.6,210.0,Medium,N,Sophomore,$10k-20k
+97,62.31,0.0,Medium,N,Senior,$20k+
+43,62.14,95.0,Medium,N,Freshman,$10k-20k
+279,61.9,130.0,Medium,N,Senior,$20k+
+115,61.81,0.0,Medium,Y,Senior,$10k-20k
+192,61.23,0.0,Medium,Y,Sophomore,$5k-10k
+90,61.17,335.0,Medium,N,Sophomore,$20k+
+53,60.8,260.0,Medium,N,Junior,$5k-10k
+4,60.64,0.0,Medium,N,Senior,$10k-20k
+143,60.3,35.0,Medium,N,Graduate,$10k-20k
+373,60.28,35.0,Medium,N,Senior,Under $5k
+30,60.24,0.0,Medium,N,Senior,$10k-20k
+207,59.49,35.0,Medium,N,Senior,Under $5k
+104,59.42,105.0,Medium,N,Junior,Under $5k
+290,59.31,35.0,Medium,N,Freshman,$5k-10k
+343,59.2,0.0,Medium,Y,Graduate,$10k-20k
+291,58.62,95.0,Medium,N,Senior,Under $5k
+367,57.91,0.0,Medium,Y,Sophomore,$10k-20k
+350,57.85,70.0,Medium,Y,Graduate,$5k-10k
+8,57.83,35.0,Medium,N,Sophomore,$5k-10k
+22,57.38,0.0,Medium,N,Sophomore,$10k-20k
+315,57.23,105.0,Medium,N,Sophomore,Under $5k
+63,56.42,310.0,Medium,N,Freshman,$5k-10k
+307,55.09,35.0,Medium,Y,Graduate,$5k-10k
+123,54.9,105.0,Medium,N,Graduate,$20k+
+191,54.82,0.0,Medium,N,Sophomore,$20k+
+210,54.68,0.0,Medium,N,Junior,$20k+
+26,53.98,0.0,Medium,N,Graduate,$5k-10k
+267,52.7,0.0,Medium,N,Sophomore,$10k-20k
+190,52.49,235.0,Medium,N,Sophomore,$5k-10k
+72,52.11,0.0,Medium,N,Sophomore,$20k+
+44,52.02,0.0,Medium,N,Junior,Under $5k
+16,51.77,0.0,Medium,N,Junior,$5k-10k
+2,51.15,0.0,Medium,N,Sophomore,$10k-20k
+384,50.98,0.0,Medium,N,Junior,$20k+
+139,50.63,35.0,Medium,N,Sophomore,$5k-10k
+369,50.49,0.0,Medium,N,Freshman,$5k-10k
+24,50.1,0.0,Medium,N,Freshman,$5k-10k
+112,49.85,0.0,Medium,N,Freshman,$10k-20k
+148,49.83,0.0,Medium,N,Sophomore,$10k-20k
+357,49.82,165.0,Medium,N,Graduate,$10k-20k
+239,49.31,60.0,Medium,N,Sophomore,$10k-20k
+244,49.19,35.0,Medium,N,Senior,$5k-10k
+62,45.99,335.0,Medium,N,Senior,$10k-20k
+100,45.93,35.0,Medium,Y,Senior,Under $5k
+82,45.75,60.0,Medium,N,Junior,Under $5k
+254,45.21,0.0,Medium,N,Freshman,$20k+
+391,45.15,35.0,Medium,N,Senior,$5k-10k
+372,45.13,0.0,Medium,N,Sophomore,$5k-10k
+17,44.68,60.0,Medium,N,Graduate,Under $5k
+78,44.61,0.0,Medium,N,Junior,$10k-20k
+64,44.44,0.0,Medium,N,Sophomore,$5k-10k
+297,44.41,35.0,Medium,N,Senior,Under $5k
+154,43.92,0.0,Medium,N,Junior,$5k-10k
+392,43.66,35.0,Medium,N,Sophomore,Under $5k
+364,43.64,60.0,Medium,N,Senior,$5k-10k
+257,43.53,60.0,Medium,N,Freshman,$5k-10k
+165,42.88,35.0,Medium,N,Senior,Under $5k
+99,42.82,95.0,Low,N,Sophomore,$5k-10k
+329,42.69,350.0,Low,Y,Junior,$5k-10k
+25,42.4,0.0,Low,N,Sophomore,$5k-10k
+222,42.4,35.0,Low,N,Junior,Under $5k
+94,42.16,95.0,Low,N,Junior,$5k-10k
+334,42.04,0.0,Low,N,Senior,$20k+
+234,41.72,0.0,Low,N,Senior,$5k-10k
+202,41.47,60.0,Low,N,Junior,Under $5k
+175,41.41,0.0,Low,N,Senior,Under $5k
+324,41.31,130.0,Low,N,Senior,$5k-10k
+258,40.91,235.0,Low,N,Graduate,$10k-20k
+248,40.61,0.0,Low,N,Senior,$20k+
+32,40.6,35.0,Low,N,Junior,Under $5k
+249,40.44,35.0,Low,N,Sophomore,Under $5k
+61,40.44,0.0,Low,N,Junior,$10k-20k
+338,40.4,0.0,Low,Y,Senior,$10k-20k
+218,40.37,35.0,Low,N,Sophomore,$10k-20k
+206,39.74,0.0,Low,Y,Freshman,$10k-20k
+400,39.3,70.0,Low,N,Junior,Under $5k
+262,39.18,0.0,Low,N,Junior,$10k-20k
+368,39.14,35.0,Low,N,Junior,$5k-10k
+341,38.87,70.0,Low,N,Senior,$10k-20k
+71,38.78,0.0,Low,N,Sophomore,Under $5k
+220,38.26,60.0,Low,N,Senior,$10k-20k
+396,38.13,0.0,Low,N,Sophomore,$10k-20k
+232,38.11,0.0,Low,N,Senior,$20k+
+138,37.98,0.0,Low,N,Junior,$5k-10k
+88,37.73,0.0,Low,N,Junior,Under $5k
+217,37.34,35.0,Low,N,Junior,$20k+
+107,37.33,0.0,Low,Y,Sophomore,$10k-20k
+180,36.97,0.0,Low,N,Junior,$10k-20k
+231,36.72,0.0,Low,N,Graduate,$5k-10k
+339,36.6,0.0,Low,N,Freshman,$20k+
+277,36.49,0.0,Low,N,Senior,Under $5k
+308,35.81,0.0,Low,N,Senior,Under $5k
+375,35.59,0.0,Low,N,Junior,$10k-20k
+253,35.36,35.0,Low,N,Senior,$5k-10k
+288,35.07,35.0,Low,N,Senior,$5k-10k
+294,34.76,0.0,Low,N,Junior,$5k-10k
+120,34.72,0.0,Low,N,Sophomore,Under $5k
+390,34.49,60.0,Low,N,Freshman,$5k-10k
+173,33.95,35.0,Low,Y,Senior,$10k-20k
+359,33.92,0.0,Low,N,Junior,Under $5k
+245,33.67,35.0,Low,N,Freshman,$10k-20k
+169,32.76,185.0,Low,N,Senior,$5k-10k
+205,32.7,35.0,Low,N,Graduate,$5k-10k
+116,32.45,0.0,Low,N,Junior,$10k-20k
+399,32.42,35.0,Low,N,Junior,Under $5k
+42,32.42,0.0,Low,N,Senior,Under $5k
+119,32.29,0.0,Low,N,Freshman,$5k-10k
+336,32.27,0.0,Low,N,Junior,$10k-20k
+236,32.22,0.0,Low,N,Junior,$20k+
+51,32.02,60.0,Low,N,Freshman,$10k-20k
+140,31.84,0.0,Low,N,Senior,$10k-20k
+243,31.77,0.0,Low,N,Junior,$5k-10k
+29,31.7,0.0,Low,N,Junior,$5k-10k
+164,31.7,0.0,Low,N,Junior,$5k-10k
+387,31.6,0.0,Low,N,Senior,$20k+
+81,31.31,0.0,Low,N,Freshman,$10k-20k
+95,31.27,0.0,Low,N,Senior,$10k-20k
+382,30.79,0.0,Low,Y,Freshman,$10k-20k
+79,30.74,0.0,Low,Y,Sophomore,$5k-10k
+144,30.44,0.0,Low,N,Senior,$10k-20k
+282,30.41,0.0,Low,Y,Freshman,$10k-20k
+386,30.2,0.0,Low,N,Senior,$5k-10k
+393,30.09,0.0,Low,N,Graduate,$5k-10k
+102,30.03,0.0,Low,N,Senior,Under $5k
+395,29.69,0.0,Low,N,Senior,$5k-10k
+142,29.2,0.0,Low,N,Graduate,$5k-10k
+157,28.92,35.0,Low,Y,Graduate,$5k-10k
+229,28.91,35.0,Low,N,Senior,Under $5k
+96,28.58,0.0,Low,N,Junior,Under $5k
+127,28.43,0.0,Low,N,Senior,$10k-20k
+46,28.34,0.0,Low,N,Junior,$5k-10k
+289,28.24,0.0,Low,Y,Junior,Under $5k
+211,27.96,35.0,Low,N,Graduate,Under $5k
+75,27.4,0.0,Low,N,Junior,Under $5k
+172,25.26,35.0,Low,N,Senior,$5k-10k
+331,24.73,0.0,Low,N,Junior,$10k-20k
+122,24.65,0.0,Low,Y,Junior,$10k-20k
+337,24.26,0.0,Low,N,Senior,Under $5k
+48,24.15,0.0,Low,Y,Freshman,$5k-10k
+310,23.51,0.0,Low,N,Junior,$20k+
+60,23.29,35.0,Low,N,Sophomore,$10k-20k
+328,22.92,0.0,Low,N,Sophomore,$10k-20k
+265,22.59,60.0,Low,N,Graduate,$10k-20k
+45,22.27,0.0,Low,N,Sophomore,Under $5k
+83,22.21,35.0,Low,N,Sophomore,$5k-10k
+314,22.05,35.0,Low,N,Freshman,$10k-20k
+196,22.04,35.0,Low,N,Junior,Under $5k
+219,21.57,35.0,Low,N,Freshman,$10k-20k
+352,21.41,0.0,Low,N,Junior,$5k-10k
+103,21.33,0.0,Low,N,Senior,$5k-10k
+252,20.81,0.0,Low,Y,Junior,$5k-10k
+118,20.36,0.0,Low,N,Sophomore,Under $5k
+330,20.24,0.0,Low,N,Senior,$5k-10k
+188,19.69,0.0,Low,N,Senior,$10k-20k
+152,19.61,35.0,Low,N,Junior,Under $5k
+215,19.19,0.0,Low,N,Graduate,Under $5k
+268,18.87,35.0,Low,N,Junior,$5k-10k
+41,17.39,0.0,Low,N,Senior,$5k-10k
+344,17.39,0.0,Low,N,Senior,$5k-10k
+185,17.3,35.0,Low,N,Junior,Under $5k
+85,16.82,35.0,Low,N,Freshman,$5k-10k
+28,15.96,0.0,Low,N,Freshman,Under $5k
+201,15.88,0.0,Low,N,Graduate,$5k-10k
+312,15.63,0.0,Low,N,Graduate,$5k-10k
+34,15.16,0.0,Low,N,Junior,Under $5k
+134,15.07,0.0,Low,N,Freshman,$5k-10k
+379,14.78,0.0,Low,N,Senior,$20k+
+7,14.62,0.0,Low,N,Graduate,Under $5k
+54,14.61,0.0,Low,N,Junior,$10k-20k
+204,14.55,0.0,Low,N,Junior,$5k-10k
+182,14.55,0.0,Low,N,Junior,$5k-10k
+21,14.11,0.0,Low,N,Freshman,$5k-10k
+358,14.11,0.0,Low,N,Freshman,$5k-10k
+59,13.86,0.0,Low,N,Junior,$10k-20k
+147,13.29,0.0,Low,N,Junior,$5k-10k
+353,13.1,0.0,Low,N,Junior,$5k-10k
+317,12.54,0.0,Low,N,Senior,$5k-10k
+283,12.2,0.0,Low,N,Junior,$5k-10k
+296,11.93,0.0,Low,N,Freshman,Under $5k
+276,10.96,0.0,Low,N,Junior,$5k-10k
+370,10.92,0.0,Low,N,Senior,$5k-10k
+240,10.41,0.0,Low,N,Senior,Under $5k
+132,10.28,0.0,Low,N,Freshman,$5k-10k
+37,10.26,0.0,Low,N,Graduate,$5k-10k
+159,10.25,0.0,Low,N,Graduate,$5k-10k
+260,8.41,0.0,Low,N,Senior,$5k-10k
+194,7.86,0.0,Low,N,Senior,$5k-10k
+363,7.3,0.0,Low,N,Junior,Under $5k
+383,7.12,0.0,Low,N,Freshman,$5k-10k
+33,7.06,0.0,Low,N,Junior,$5k-10k
+293,6.8,0.0,Low,N,Freshman,Under $5k

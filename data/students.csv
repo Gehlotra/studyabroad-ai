@@ -1,0 +1,401 @@
+STUDENT_ID,AGE_RANGE,YEAR_IN_SCHOOL,MAJOR,GPA_RANGE,BUDGET_RANGE,HOME_REGION,FIRST_GEN,PREMIUM_MEMBER,SIGNUP_DATE
+1,21-23,Junior,Languages,3.5-4.0,$5k-10k,West,N,N,2025-01-18
+2,18-20,Sophomore,Languages,3.5-4.0,$10k-20k,West,Y,N,2025-04-09
+3,21-23,Senior,Social Sciences,2.5-2.9,$5k-10k,Midwest,Y,N,2025-07-06
+4,21-23,Senior,Languages,3.5-4.0,$10k-20k,Northeast,Y,N,2025-04-22
+5,21-23,Junior,Computer Science,3.0-3.4,Under $5k,Midwest,Y,N,2025-05-27
+6,18-20,Sophomore,Arts & Design,3.0-3.4,$5k-10k,Northeast,N,Y,2025-05-15
+7,24-26,Graduate,Environmental Science,3.5-4.0,Under $5k,South,N,N,2025-04-03
+8,18-20,Sophomore,Environmental Science,3.0-3.4,$5k-10k,Northeast,N,N,2025-02-06
+9,18-20,Sophomore,Languages,3.5-4.0,Under $5k,South,N,N,2025-04-23
+10,18-20,Sophomore,Social Sciences,2.5-2.9,Under $5k,South,Y,N,2025-01-15
+11,21-23,Junior,Arts & Design,3.5-4.0,$5k-10k,West,Y,Y,2025-07-23
+12,21-23,Junior,Environmental Science,3.0-3.4,$20k+,Midwest,Y,Y,2025-02-02
+13,21-23,Junior,Health Sciences,3.5-4.0,$5k-10k,Midwest,Y,Y,2025-03-03
+14,18-20,Sophomore,Business,3.0-3.4,Under $5k,South,N,Y,2025-06-28
+15,24-26,Graduate,Arts & Design,3.5-4.0,$5k-10k,South,N,N,2025-07-28
+16,21-23,Junior,Engineering,3.5-4.0,$5k-10k,Northeast,N,N,2025-03-05
+17,24-26,Graduate,Social Sciences,2.5-2.9,Under $5k,Midwest,Y,N,2025-02-06
+18,18-20,Sophomore,Health Sciences,3.0-3.4,$5k-10k,West,N,N,2025-05-27
+19,24-26,Graduate,Health Sciences,3.5-4.0,Under $5k,West,N,N,2025-08-03
+20,21-23,Junior,Business,3.5-4.0,$10k-20k,South,Y,N,2025-03-14
+21,18-20,Freshman,Engineering,2.5-2.9,$5k-10k,Midwest,N,N,2025-04-04
+22,18-20,Sophomore,Arts & Design,2.5-2.9,$10k-20k,Midwest,N,N,2025-06-21
+23,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,West,N,N,2025-07-20
+24,18-20,Freshman,Engineering,2.5-2.9,$5k-10k,South,Y,N,2025-02-18
+25,18-20,Sophomore,Computer Science,3.0-3.4,$5k-10k,Northeast,Y,N,2025-02-20
+26,27+,Graduate,Business,3.0-3.4,$5k-10k,Midwest,N,N,2025-02-25
+27,24-26,Graduate,Computer Science,3.0-3.4,Under $5k,Northeast,N,Y,2025-01-23
+28,18-20,Freshman,Engineering,3.0-3.4,Under $5k,West,N,N,2025-01-11
+29,21-23,Junior,Computer Science,3.5-4.0,$5k-10k,South,Y,N,2025-01-11
+30,21-23,Senior,Health Sciences,2.5-2.9,$10k-20k,Northeast,Y,N,2025-07-08
+31,18-20,Sophomore,Languages,3.0-3.4,$20k+,Northeast,N,N,2025-02-23
+32,21-23,Junior,Arts & Design,3.0-3.4,Under $5k,South,Y,N,2025-07-25
+33,21-23,Junior,Arts & Design,3.5-4.0,$5k-10k,West,N,N,2025-06-30
+34,21-23,Junior,Languages,3.0-3.4,Under $5k,West,N,N,2025-06-26
+35,18-20,Sophomore,Languages,3.5-4.0,$10k-20k,South,N,N,2025-07-14
+36,18-20,Sophomore,Business,3.0-3.4,$10k-20k,Northeast,N,N,2025-02-20
+37,24-26,Graduate,Environmental Science,3.5-4.0,$5k-10k,Midwest,N,N,2025-04-16
+38,21-23,Senior,Social Sciences,3.0-3.4,$10k-20k,West,Y,Y,2025-01-16
+39,21-23,Junior,Social Sciences,3.5-4.0,Under $5k,Northeast,N,N,2025-01-28
+40,21-23,Junior,Social Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-05-23
+41,21-23,Senior,Health Sciences,3.0-3.4,$5k-10k,West,N,N,2025-01-12
+42,21-23,Senior,Environmental Science,3.0-3.4,Under $5k,South,Y,N,2025-03-23
+43,18-20,Freshman,Environmental Science,3.0-3.4,$10k-20k,Northeast,Y,N,2025-04-29
+44,21-23,Junior,Languages,3.0-3.4,Under $5k,Northeast,Y,N,2025-04-04
+45,18-20,Sophomore,Health Sciences,3.0-3.4,Under $5k,West,N,N,2025-05-17
+46,21-23,Junior,Environmental Science,3.0-3.4,$5k-10k,Midwest,N,N,2025-03-09
+47,21-23,Junior,Business,3.0-3.4,$10k-20k,South,N,N,2025-08-04
+48,18-20,Freshman,Environmental Science,3.5-4.0,$5k-10k,Midwest,N,Y,2025-05-07
+49,18-20,Sophomore,Arts & Design,2.5-2.9,$5k-10k,West,N,N,2025-04-14
+50,21-23,Senior,Arts & Design,3.0-3.4,$20k+,Midwest,N,N,2025-07-08
+51,18-20,Freshman,Languages,3.5-4.0,$10k-20k,Midwest,N,N,2025-01-09
+52,21-23,Junior,Environmental Science,2.5-2.9,Under $5k,Northeast,N,Y,2025-08-11
+53,21-23,Junior,Languages,3.0-3.4,$5k-10k,Northeast,Y,N,2025-01-21
+54,21-23,Junior,Engineering,3.5-4.0,$10k-20k,Midwest,N,N,2025-04-05
+55,18-20,Sophomore,Computer Science,2.5-2.9,$5k-10k,Midwest,N,N,2025-03-25
+56,21-23,Junior,Computer Science,3.0-3.4,$5k-10k,Midwest,N,N,2025-02-27
+57,24-26,Graduate,Business,3.5-4.0,Under $5k,Northeast,N,Y,2025-02-17
+58,18-20,Freshman,Computer Science,2.5-2.9,$20k+,Midwest,Y,N,2025-06-08
+59,21-23,Junior,Languages,3.5-4.0,$10k-20k,Northeast,N,N,2025-08-17
+60,18-20,Sophomore,Social Sciences,3.5-4.0,$10k-20k,South,N,N,2025-04-06
+61,21-23,Junior,Environmental Science,3.5-4.0,$10k-20k,Midwest,Y,N,2025-06-15
+62,21-23,Senior,Computer Science,3.0-3.4,$10k-20k,Midwest,Y,N,2025-05-11
+63,18-20,Freshman,Computer Science,3.0-3.4,$5k-10k,Midwest,Y,N,2025-02-23
+64,18-20,Sophomore,Environmental Science,3.5-4.0,$5k-10k,Northeast,N,N,2025-06-21
+65,18-20,Sophomore,Arts & Design,2.5-2.9,Under $5k,Northeast,N,N,2025-03-10
+66,21-23,Senior,Business,3.5-4.0,$10k-20k,South,N,N,2025-04-17
+67,21-23,Junior,Business,3.0-3.4,Under $5k,West,Y,N,2025-05-02
+68,27+,Graduate,Arts & Design,3.0-3.4,$5k-10k,West,N,N,2025-06-29
+69,21-23,Junior,Languages,3.0-3.4,$20k+,South,Y,N,2025-06-23
+70,21-23,Senior,Social Sciences,3.5-4.0,Under $5k,West,N,Y,2025-08-14
+71,18-20,Sophomore,Computer Science,3.5-4.0,Under $5k,West,Y,N,2025-07-22
+72,18-20,Sophomore,Engineering,2.5-2.9,$20k+,Midwest,N,N,2025-02-19
+73,21-23,Junior,Computer Science,3.0-3.4,$20k+,Midwest,Y,N,2025-04-30
+74,21-23,Senior,Arts & Design,3.0-3.4,$20k+,Northeast,Y,N,2025-02-22
+75,21-23,Junior,Environmental Science,3.5-4.0,Under $5k,West,N,N,2025-06-08
+76,21-23,Junior,Arts & Design,3.0-3.4,$5k-10k,Northeast,N,N,2025-05-08
+77,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,South,N,N,2025-03-12
+78,21-23,Junior,Engineering,3.5-4.0,$10k-20k,Midwest,N,N,2025-04-16
+79,18-20,Sophomore,Arts & Design,3.5-4.0,$5k-10k,Northeast,N,Y,2025-07-05
+80,21-23,Junior,Business,3.5-4.0,$10k-20k,West,N,N,2025-03-12
+81,18-20,Freshman,Languages,2.5-2.9,$10k-20k,Midwest,N,N,2025-04-08
+82,21-23,Junior,Arts & Design,3.0-3.4,Under $5k,Midwest,N,N,2025-02-21
+83,18-20,Sophomore,Business,2.5-2.9,$5k-10k,South,N,N,2025-06-24
+84,24-26,Graduate,Health Sciences,3.5-4.0,Under $5k,South,N,N,2025-02-06
+85,18-20,Freshman,Social Sciences,3.5-4.0,$5k-10k,West,Y,N,2025-03-23
+86,21-23,Junior,Business,3.0-3.4,$5k-10k,South,Y,N,2025-05-15
+87,21-23,Junior,Computer Science,3.0-3.4,$10k-20k,South,N,N,2025-07-01
+88,21-23,Junior,Computer Science,2.5-2.9,Under $5k,Midwest,Y,N,2025-07-01
+89,18-20,Sophomore,Environmental Science,3.5-4.0,Under $5k,Midwest,N,Y,2025-05-13
+90,18-20,Sophomore,Computer Science,3.0-3.4,$20k+,Northeast,N,N,2025-05-13
+91,18-20,Sophomore,Social Sciences,3.0-3.4,$20k+,Midwest,Y,N,2025-05-14
+92,18-20,Sophomore,Computer Science,3.0-3.4,$10k-20k,Midwest,N,N,2025-07-16
+93,18-20,Sophomore,Arts & Design,3.0-3.4,Under $5k,Northeast,Y,N,2025-01-22
+94,21-23,Junior,Social Sciences,2.5-2.9,$5k-10k,Midwest,N,N,2025-05-05
+95,21-23,Senior,Environmental Science,3.5-4.0,$10k-20k,Midwest,Y,N,2025-02-20
+96,21-23,Junior,Social Sciences,3.5-4.0,Under $5k,Midwest,N,N,2025-04-14
+97,21-23,Senior,Arts & Design,3.0-3.4,$20k+,South,N,N,2025-02-04
+98,18-20,Sophomore,Health Sciences,2.5-2.9,$10k-20k,Midwest,Y,N,2025-06-07
+99,18-20,Sophomore,Business,3.0-3.4,$5k-10k,Midwest,N,N,2025-08-11
+100,21-23,Senior,Arts & Design,3.5-4.0,Under $5k,West,N,Y,2025-06-30
+101,27+,Graduate,Business,3.0-3.4,$10k-20k,West,Y,N,2025-04-01
+102,21-23,Senior,Computer Science,2.5-2.9,Under $5k,Midwest,Y,N,2025-06-22
+103,21-23,Senior,Environmental Science,2.5-2.9,$5k-10k,Northeast,N,N,2025-04-22
+104,21-23,Junior,Engineering,3.0-3.4,Under $5k,South,N,N,2025-04-16
+105,21-23,Junior,Computer Science,2.5-2.9,$10k-20k,Northeast,N,Y,2025-06-22
+106,27+,Graduate,Environmental Science,3.0-3.4,$10k-20k,Midwest,Y,N,2025-07-23
+107,18-20,Sophomore,Business,2.5-2.9,$10k-20k,South,N,Y,2025-02-13
+108,18-20,Sophomore,Arts & Design,3.5-4.0,$10k-20k,Midwest,Y,N,2025-04-15
+109,21-23,Junior,Computer Science,3.5-4.0,$5k-10k,Midwest,N,N,2025-06-01
+110,18-20,Sophomore,Business,3.0-3.4,Under $5k,South,Y,N,2025-03-07
+111,21-23,Junior,Health Sciences,2.5-2.9,Under $5k,Northeast,N,Y,2025-03-21
+112,18-20,Freshman,Languages,3.0-3.4,$10k-20k,Midwest,Y,N,2025-05-04
+113,18-20,Sophomore,Languages,3.0-3.4,$10k-20k,Midwest,N,Y,2025-06-28
+114,21-23,Junior,Computer Science,2.5-2.9,Under $5k,Midwest,N,N,2025-04-06
+115,21-23,Senior,Engineering,2.5-2.9,$10k-20k,West,N,Y,2025-01-09
+116,21-23,Junior,Languages,3.5-4.0,$10k-20k,Midwest,Y,N,2025-08-12
+117,21-23,Junior,Health Sciences,3.0-3.4,$20k+,Northeast,Y,N,2025-05-07
+118,18-20,Sophomore,Health Sciences,3.0-3.4,Under $5k,South,N,N,2025-02-15
+119,18-20,Freshman,Health Sciences,3.0-3.4,$5k-10k,South,Y,N,2025-04-30
+120,18-20,Sophomore,Social Sciences,3.0-3.4,Under $5k,Midwest,N,N,2025-05-14
+121,18-20,Freshman,Languages,3.5-4.0,$5k-10k,Midwest,Y,N,2025-05-12
+122,21-23,Junior,Health Sciences,2.5-2.9,$10k-20k,South,N,Y,2025-05-24
+123,27+,Graduate,Engineering,3.0-3.4,$20k+,South,N,N,2025-02-04
+124,21-23,Senior,Business,3.0-3.4,Under $5k,West,Y,N,2025-03-25
+125,24-26,Graduate,Social Sciences,3.0-3.4,Under $5k,South,N,N,2025-04-20
+126,18-20,Sophomore,Languages,3.5-4.0,$10k-20k,Northeast,Y,Y,2025-02-10
+127,21-23,Senior,Languages,3.5-4.0,$10k-20k,South,N,N,2025-03-20
+128,21-23,Senior,Health Sciences,2.5-2.9,$5k-10k,Midwest,N,N,2025-06-26
+129,21-23,Senior,Health Sciences,3.0-3.4,$20k+,West,Y,N,2025-02-19
+130,18-20,Sophomore,Social Sciences,3.5-4.0,$5k-10k,West,N,Y,2025-07-24
+131,21-23,Junior,Environmental Science,3.0-3.4,$5k-10k,Midwest,N,N,2025-02-17
+132,18-20,Freshman,Computer Science,3.0-3.4,$5k-10k,West,N,N,2025-06-29
+133,21-23,Junior,Health Sciences,3.5-4.0,$20k+,Midwest,N,N,2025-07-23
+134,18-20,Freshman,Languages,3.0-3.4,$5k-10k,South,N,N,2025-04-08
+135,18-20,Sophomore,Computer Science,3.0-3.4,$5k-10k,South,Y,N,2025-07-13
+136,21-23,Senior,Languages,3.0-3.4,$5k-10k,Northeast,N,Y,2025-03-12
+137,21-23,Senior,Arts & Design,3.0-3.4,$20k+,Midwest,N,N,2025-05-11
+138,21-23,Junior,Environmental Science,3.0-3.4,$5k-10k,Midwest,N,N,2025-05-09
+139,18-20,Sophomore,Business,3.0-3.4,$5k-10k,Northeast,N,N,2025-02-16
+140,21-23,Senior,Arts & Design,3.5-4.0,$10k-20k,West,N,N,2025-05-16
+141,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,Midwest,N,N,2025-07-19
+142,27+,Graduate,Health Sciences,3.5-4.0,$5k-10k,Northeast,N,N,2025-05-29
+143,24-26,Graduate,Health Sciences,3.0-3.4,$10k-20k,South,Y,N,2025-04-22
+144,21-23,Senior,Health Sciences,3.5-4.0,$10k-20k,Midwest,N,N,2025-08-09
+145,21-23,Junior,Health Sciences,3.5-4.0,$10k-20k,South,Y,Y,2025-05-11
+146,18-20,Freshman,Health Sciences,3.5-4.0,$5k-10k,West,Y,Y,2025-08-15
+147,21-23,Junior,Health Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-04-19
+148,18-20,Sophomore,Social Sciences,2.5-2.9,$10k-20k,West,Y,N,2025-07-13
+149,18-20,Freshman,Business,3.0-3.4,$20k+,Midwest,N,N,2025-06-24
+150,18-20,Sophomore,Engineering,3.0-3.4,$20k+,Northeast,N,N,2025-02-02
+151,21-23,Junior,Computer Science,3.5-4.0,Under $5k,Midwest,N,Y,2025-08-13
+152,21-23,Junior,Environmental Science,3.0-3.4,Under $5k,Midwest,N,N,2025-07-06
+153,21-23,Senior,Environmental Science,3.0-3.4,$10k-20k,Northeast,N,Y,2025-08-04
+154,21-23,Junior,Social Sciences,3.0-3.4,$5k-10k,Northeast,Y,N,2025-06-24
+155,21-23,Junior,Arts & Design,3.5-4.0,$10k-20k,Midwest,Y,N,2025-01-24
+156,21-23,Senior,Arts & Design,3.0-3.4,Under $5k,Midwest,N,Y,2025-02-23
+157,24-26,Graduate,Business,2.5-2.9,$5k-10k,West,Y,Y,2025-04-30
+158,18-20,Freshman,Health Sciences,3.5-4.0,$10k-20k,Midwest,N,N,2025-04-05
+159,24-26,Graduate,Health Sciences,2.5-2.9,$5k-10k,Northeast,N,N,2025-06-16
+160,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,West,N,Y,2025-02-06
+161,27+,Graduate,Environmental Science,3.5-4.0,$10k-20k,Midwest,N,Y,2025-07-26
+162,21-23,Junior,Engineering,3.5-4.0,$10k-20k,South,N,Y,2025-02-10
+163,21-23,Senior,Environmental Science,3.0-3.4,$20k+,Northeast,N,N,2025-08-06
+164,21-23,Junior,Business,3.5-4.0,$5k-10k,Northeast,Y,N,2025-05-22
+165,21-23,Senior,Social Sciences,3.5-4.0,Under $5k,West,N,N,2025-07-20
+166,18-20,Sophomore,Health Sciences,3.0-3.4,Under $5k,West,Y,Y,2025-02-18
+167,18-20,Sophomore,Engineering,2.5-2.9,$5k-10k,Midwest,N,Y,2025-02-12
+168,18-20,Sophomore,Business,3.0-3.4,Under $5k,West,N,N,2025-06-12
+169,21-23,Senior,Environmental Science,3.5-4.0,$5k-10k,Midwest,N,N,2025-06-27
+170,18-20,Sophomore,Environmental Science,3.0-3.4,$10k-20k,Midwest,Y,N,2025-04-25
+171,21-23,Senior,Computer Science,2.5-2.9,$10k-20k,Northeast,N,Y,2025-05-28
+172,21-23,Senior,Environmental Science,3.5-4.0,$5k-10k,Midwest,N,N,2025-04-21
+173,21-23,Senior,Health Sciences,3.0-3.4,$10k-20k,Midwest,Y,Y,2025-03-29
+174,21-23,Junior,Languages,3.0-3.4,$10k-20k,West,N,N,2025-07-14
+175,21-23,Senior,Arts & Design,3.5-4.0,Under $5k,Midwest,Y,N,2025-07-25
+176,18-20,Sophomore,Engineering,3.0-3.4,$5k-10k,South,Y,N,2025-02-17
+177,18-20,Freshman,Social Sciences,2.5-2.9,$20k+,Northeast,N,Y,2025-01-18
+178,21-23,Senior,Business,3.0-3.4,$10k-20k,South,N,Y,2025-04-24
+179,27+,Graduate,Social Sciences,3.0-3.4,$10k-20k,Midwest,Y,N,2025-03-05
+180,21-23,Junior,Health Sciences,3.0-3.4,$10k-20k,Midwest,Y,N,2025-01-14
+181,21-23,Senior,Social Sciences,2.5-2.9,$10k-20k,South,Y,N,2025-03-04
+182,21-23,Junior,Social Sciences,3.0-3.4,$5k-10k,South,N,N,2025-03-16
+183,18-20,Freshman,Engineering,3.0-3.4,$5k-10k,Midwest,Y,N,2025-03-28
+184,21-23,Senior,Engineering,3.0-3.4,$5k-10k,Midwest,N,N,2025-03-28
+185,21-23,Junior,Environmental Science,2.5-2.9,Under $5k,South,N,N,2025-02-02
+186,18-20,Sophomore,Social Sciences,3.0-3.4,$5k-10k,Northeast,N,Y,2025-04-01
+187,24-26,Graduate,Languages,3.5-4.0,Under $5k,South,Y,N,2025-03-22
+188,21-23,Senior,Arts & Design,3.5-4.0,$10k-20k,Midwest,N,N,2025-08-12
+189,21-23,Junior,Engineering,2.5-2.9,$10k-20k,Northeast,N,N,2025-04-18
+190,18-20,Sophomore,Business,2.5-2.9,$5k-10k,Midwest,N,N,2025-06-25
+191,18-20,Sophomore,Computer Science,2.5-2.9,$20k+,West,N,N,2025-07-03
+192,18-20,Sophomore,Computer Science,3.5-4.0,$5k-10k,Midwest,N,Y,2025-03-29
+193,18-20,Sophomore,Social Sciences,3.0-3.4,$10k-20k,South,N,Y,2025-04-17
+194,21-23,Senior,Health Sciences,2.5-2.9,$5k-10k,Midwest,N,N,2025-07-07
+195,18-20,Freshman,Computer Science,3.5-4.0,$10k-20k,West,N,N,2025-02-02
+196,21-23,Junior,Arts & Design,3.5-4.0,Under $5k,Midwest,N,N,2025-06-28
+197,21-23,Senior,Computer Science,2.5-2.9,$5k-10k,Midwest,N,Y,2025-06-30
+198,21-23,Senior,Arts & Design,2.5-2.9,$20k+,South,Y,N,2025-01-17
+199,18-20,Freshman,Languages,3.0-3.4,$5k-10k,Midwest,N,N,2025-08-11
+200,21-23,Junior,Computer Science,3.5-4.0,$10k-20k,Midwest,N,N,2025-04-01
+201,24-26,Graduate,Arts & Design,3.0-3.4,$5k-10k,Northeast,N,N,2025-05-02
+202,21-23,Junior,Environmental Science,3.0-3.4,Under $5k,Midwest,N,N,2025-07-31
+203,21-23,Senior,Arts & Design,2.5-2.9,$5k-10k,Northeast,N,N,2025-07-21
+204,21-23,Junior,Arts & Design,3.0-3.4,$5k-10k,Midwest,N,N,2025-05-17
+205,24-26,Graduate,Arts & Design,2.5-2.9,$5k-10k,Midwest,N,N,2025-03-03
+206,18-20,Freshman,Social Sciences,3.0-3.4,$10k-20k,Midwest,Y,Y,2025-03-02
+207,21-23,Senior,Social Sciences,3.0-3.4,Under $5k,West,N,N,2025-01-20
+208,18-20,Freshman,Engineering,2.5-2.9,$5k-10k,Midwest,N,N,2025-06-25
+209,18-20,Sophomore,Languages,3.0-3.4,$20k+,Midwest,N,N,2025-04-25
+210,21-23,Junior,Health Sciences,3.0-3.4,$20k+,West,N,N,2025-01-30
+211,27+,Graduate,Social Sciences,3.5-4.0,Under $5k,West,N,N,2025-03-16
+212,24-26,Graduate,Business,3.0-3.4,$20k+,Northeast,N,N,2025-04-14
+213,21-23,Junior,Engineering,3.0-3.4,$20k+,Northeast,N,Y,2025-07-29
+214,18-20,Sophomore,Computer Science,2.5-2.9,$10k-20k,Midwest,N,N,2025-05-10
+215,27+,Graduate,Arts & Design,3.0-3.4,Under $5k,South,N,N,2025-02-13
+216,18-20,Sophomore,Arts & Design,3.5-4.0,$10k-20k,Midwest,N,Y,2025-03-01
+217,21-23,Junior,Computer Science,3.5-4.0,$20k+,Midwest,N,N,2025-01-20
+218,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,Northeast,N,N,2025-01-21
+219,18-20,Freshman,Social Sciences,3.0-3.4,$10k-20k,South,N,N,2025-08-10
+220,21-23,Senior,Business,2.5-2.9,$10k-20k,Midwest,N,N,2025-04-27
+221,18-20,Sophomore,Engineering,3.5-4.0,$10k-20k,Midwest,N,Y,2025-03-30
+222,21-23,Junior,Business,3.5-4.0,Under $5k,South,N,N,2025-01-11
+223,21-23,Junior,Engineering,3.0-3.4,$10k-20k,South,N,N,2025-05-04
+224,21-23,Junior,Languages,3.5-4.0,$5k-10k,Midwest,Y,N,2025-03-04
+225,27+,Graduate,Arts & Design,3.0-3.4,$20k+,Midwest,N,N,2025-05-18
+226,24-26,Graduate,Languages,3.5-4.0,$20k+,Midwest,N,Y,2025-06-01
+227,18-20,Freshman,Environmental Science,2.5-2.9,Under $5k,Midwest,Y,N,2025-04-23
+228,21-23,Senior,Engineering,2.5-2.9,$10k-20k,South,N,N,2025-01-12
+229,21-23,Senior,Languages,3.5-4.0,Under $5k,Midwest,Y,N,2025-01-28
+230,21-23,Junior,Computer Science,3.5-4.0,$10k-20k,Midwest,Y,N,2025-04-25
+231,27+,Graduate,Environmental Science,2.5-2.9,$5k-10k,South,N,N,2025-07-19
+232,21-23,Senior,Engineering,3.0-3.4,$20k+,Northeast,N,N,2025-01-05
+233,21-23,Junior,Arts & Design,3.5-4.0,$10k-20k,South,N,Y,2025-02-13
+234,21-23,Senior,Engineering,3.0-3.4,$5k-10k,Northeast,N,N,2025-06-17
+235,21-23,Junior,Environmental Science,3.0-3.4,$20k+,South,Y,N,2025-02-18
+236,21-23,Junior,Health Sciences,2.5-2.9,$20k+,South,N,N,2025-04-12
+237,24-26,Graduate,Environmental Science,3.0-3.4,$5k-10k,Northeast,Y,Y,2025-08-09
+238,21-23,Junior,Arts & Design,3.5-4.0,Under $5k,Midwest,Y,N,2025-05-02
+239,18-20,Sophomore,Social Sciences,2.5-2.9,$10k-20k,West,Y,N,2025-06-27
+240,21-23,Senior,Social Sciences,3.0-3.4,Under $5k,South,N,N,2025-03-18
+241,24-26,Graduate,Business,3.0-3.4,Under $5k,West,N,Y,2025-07-19
+242,21-23,Senior,Languages,3.0-3.4,$10k-20k,Midwest,N,N,2025-05-13
+243,21-23,Junior,Languages,2.5-2.9,$5k-10k,Midwest,N,N,2025-05-15
+244,21-23,Senior,Engineering,3.5-4.0,$5k-10k,Northeast,N,N,2025-05-03
+245,18-20,Freshman,Engineering,3.5-4.0,$10k-20k,Midwest,Y,N,2025-08-07
+246,21-23,Senior,Business,3.5-4.0,$5k-10k,Midwest,N,Y,2025-01-29
+247,21-23,Senior,Languages,3.0-3.4,$10k-20k,West,N,Y,2025-01-17
+248,21-23,Senior,Engineering,2.5-2.9,$20k+,South,N,N,2025-01-26
+249,18-20,Sophomore,Languages,3.5-4.0,Under $5k,Northeast,N,N,2025-08-04
+250,18-20,Freshman,Environmental Science,2.5-2.9,$5k-10k,West,Y,N,2025-05-20
+251,21-23,Senior,Health Sciences,3.5-4.0,Under $5k,Midwest,Y,N,2025-03-29
+252,21-23,Junior,Arts & Design,3.5-4.0,$5k-10k,West,N,Y,2025-06-22
+253,21-23,Senior,Health Sciences,3.5-4.0,$5k-10k,West,Y,N,2025-01-31
+254,18-20,Freshman,Engineering,2.5-2.9,$20k+,Midwest,Y,N,2025-04-26
+255,18-20,Freshman,Social Sciences,3.5-4.0,$5k-10k,Northeast,Y,Y,2025-03-30
+256,21-23,Junior,Computer Science,3.5-4.0,$5k-10k,West,N,Y,2025-07-30
+257,18-20,Freshman,Languages,3.5-4.0,$5k-10k,Midwest,N,N,2025-05-23
+258,24-26,Graduate,Languages,3.5-4.0,$10k-20k,Northeast,N,N,2025-01-10
+259,18-20,Sophomore,Health Sciences,3.5-4.0,$5k-10k,Northeast,N,N,2025-07-23
+260,21-23,Senior,Engineering,3.5-4.0,$5k-10k,Northeast,N,N,2025-01-19
+261,21-23,Junior,Engineering,3.5-4.0,$10k-20k,South,N,Y,2025-02-15
+262,21-23,Junior,Social Sciences,3.5-4.0,$10k-20k,South,N,N,2025-07-09
+263,18-20,Sophomore,Health Sciences,3.0-3.4,$5k-10k,Northeast,Y,Y,2025-07-26
+264,21-23,Senior,Business,2.5-2.9,$5k-10k,South,Y,Y,2025-05-15
+265,27+,Graduate,Business,3.0-3.4,$10k-20k,Northeast,N,N,2025-08-14
+266,21-23,Junior,Social Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-08-08
+267,18-20,Sophomore,Business,3.0-3.4,$10k-20k,South,Y,N,2025-04-13
+268,21-23,Junior,Social Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-06-28
+269,18-20,Sophomore,Languages,2.5-2.9,$10k-20k,South,N,N,2025-01-11
+270,18-20,Sophomore,Languages,3.0-3.4,$10k-20k,Midwest,Y,Y,2025-05-29
+271,21-23,Junior,Health Sciences,3.0-3.4,$20k+,Midwest,Y,N,2025-06-01
+272,18-20,Freshman,Engineering,3.0-3.4,$5k-10k,Midwest,N,Y,2025-05-24
+273,18-20,Sophomore,Health Sciences,3.0-3.4,$10k-20k,Midwest,Y,N,2025-01-08
+274,18-20,Freshman,Health Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-07-03
+275,18-20,Sophomore,Business,3.5-4.0,$5k-10k,West,Y,Y,2025-04-21
+276,21-23,Junior,Computer Science,3.0-3.4,$5k-10k,South,N,N,2025-03-20
+277,21-23,Senior,Environmental Science,2.5-2.9,Under $5k,Midwest,Y,N,2025-05-06
+278,18-20,Sophomore,Languages,3.0-3.4,$5k-10k,Midwest,N,N,2025-07-05
+279,21-23,Senior,Environmental Science,3.0-3.4,$20k+,Midwest,N,N,2025-02-05
+280,21-23,Junior,Engineering,3.5-4.0,$20k+,Midwest,N,N,2025-08-14
+281,21-23,Junior,Social Sciences,3.0-3.4,$20k+,Midwest,N,N,2025-02-11
+282,18-20,Freshman,Health Sciences,3.5-4.0,$10k-20k,Midwest,N,Y,2025-04-25
+283,21-23,Junior,Arts & Design,3.5-4.0,$5k-10k,Midwest,N,N,2025-01-08
+284,18-20,Sophomore,Arts & Design,3.0-3.4,$5k-10k,Midwest,Y,N,2025-05-03
+285,21-23,Senior,Social Sciences,2.5-2.9,$10k-20k,Midwest,N,Y,2025-01-18
+286,18-20,Sophomore,Health Sciences,3.5-4.0,$20k+,South,N,Y,2025-06-04
+287,27+,Graduate,Languages,3.0-3.4,$5k-10k,Northeast,Y,Y,2025-02-03
+288,21-23,Senior,Engineering,3.5-4.0,$5k-10k,Northeast,N,N,2025-07-06
+289,21-23,Junior,Languages,3.5-4.0,Under $5k,Northeast,Y,Y,2025-04-16
+290,18-20,Freshman,Business,3.0-3.4,$5k-10k,Midwest,N,N,2025-04-18
+291,21-23,Senior,Engineering,2.5-2.9,Under $5k,Northeast,N,N,2025-06-26
+292,24-26,Graduate,Health Sciences,3.0-3.4,$5k-10k,South,N,Y,2025-01-25
+293,18-20,Freshman,Engineering,3.0-3.4,Under $5k,Northeast,N,N,2025-02-28
+294,21-23,Junior,Languages,3.0-3.4,$5k-10k,West,N,N,2025-03-22
+295,18-20,Freshman,Computer Science,3.0-3.4,$5k-10k,Northeast,N,Y,2025-08-12
+296,18-20,Freshman,Computer Science,3.0-3.4,Under $5k,South,N,N,2025-02-12
+297,21-23,Senior,Arts & Design,3.5-4.0,Under $5k,West,N,N,2025-05-11
+298,21-23,Senior,Languages,3.5-4.0,$5k-10k,Midwest,Y,N,2025-06-24
+299,21-23,Senior,Engineering,3.5-4.0,Under $5k,South,Y,N,2025-05-09
+300,21-23,Senior,Environmental Science,3.5-4.0,Under $5k,South,Y,N,2025-03-22
+301,18-20,Sophomore,Environmental Science,3.5-4.0,Under $5k,Northeast,N,N,2025-07-21
+302,18-20,Sophomore,Languages,3.0-3.4,$5k-10k,South,N,N,2025-04-14
+303,21-23,Senior,Arts & Design,3.5-4.0,$5k-10k,Northeast,N,Y,2025-02-20
+304,21-23,Junior,Social Sciences,3.5-4.0,$5k-10k,Midwest,N,N,2025-07-01
+305,18-20,Sophomore,Computer Science,3.5-4.0,Under $5k,South,N,N,2025-02-05
+306,24-26,Graduate,Arts & Design,3.0-3.4,$10k-20k,West,N,Y,2025-08-02
+307,27+,Graduate,Arts & Design,3.0-3.4,$5k-10k,West,Y,Y,2025-05-27
+308,21-23,Senior,Environmental Science,3.0-3.4,Under $5k,Northeast,N,N,2025-06-08
+309,18-20,Sophomore,Arts & Design,3.5-4.0,$20k+,Midwest,N,N,2025-01-06
+310,21-23,Junior,Business,3.0-3.4,$20k+,Midwest,N,N,2025-01-07
+311,21-23,Senior,Arts & Design,3.5-4.0,$5k-10k,Northeast,N,Y,2025-05-26
+312,27+,Graduate,Health Sciences,2.5-2.9,$5k-10k,West,N,N,2025-04-02
+313,21-23,Junior,Languages,3.5-4.0,$20k+,Midwest,Y,N,2025-04-22
+314,18-20,Freshman,Computer Science,3.5-4.0,$10k-20k,South,N,N,2025-02-12
+315,18-20,Sophomore,Engineering,2.5-2.9,Under $5k,South,N,N,2025-07-29
+316,21-23,Senior,Social Sciences,2.5-2.9,$10k-20k,Northeast,Y,N,2025-01-22
+317,21-23,Senior,Business,3.0-3.4,$5k-10k,Midwest,N,N,2025-08-10
+318,21-23,Senior,Computer Science,3.0-3.4,$10k-20k,West,N,N,2025-03-06
+319,21-23,Junior,Arts & Design,3.5-4.0,$20k+,Northeast,N,N,2025-04-12
+320,21-23,Junior,Health Sciences,3.0-3.4,$5k-10k,Northeast,Y,Y,2025-05-13
+321,21-23,Junior,Social Sciences,3.5-4.0,Under $5k,Midwest,N,N,2025-07-27
+322,18-20,Freshman,Arts & Design,3.5-4.0,$10k-20k,West,N,N,2025-05-29
+323,18-20,Sophomore,Social Sciences,3.0-3.4,$5k-10k,South,N,N,2025-03-12
+324,21-23,Senior,Health Sciences,3.5-4.0,$5k-10k,South,N,N,2025-06-21
+325,24-26,Graduate,Engineering,3.5-4.0,$10k-20k,Midwest,N,N,2025-04-07
+326,18-20,Sophomore,Arts & Design,3.5-4.0,$10k-20k,Midwest,N,N,2025-05-17
+327,21-23,Senior,Computer Science,3.0-3.4,$5k-10k,Midwest,N,N,2025-07-06
+328,18-20,Sophomore,Environmental Science,3.0-3.4,$10k-20k,South,N,N,2025-06-15
+329,21-23,Junior,Environmental Science,2.5-2.9,$5k-10k,Northeast,Y,Y,2025-02-20
+330,21-23,Senior,Health Sciences,3.0-3.4,$5k-10k,Midwest,N,N,2025-02-03
+331,21-23,Junior,Environmental Science,3.5-4.0,$10k-20k,Midwest,Y,N,2025-04-07
+332,21-23,Junior,Business,3.0-3.4,$20k+,Midwest,N,N,2025-01-25
+333,21-23,Junior,Business,3.0-3.4,Under $5k,Northeast,Y,N,2025-04-03
+334,21-23,Senior,Arts & Design,2.5-2.9,$20k+,Northeast,Y,N,2025-03-03
+335,18-20,Sophomore,Computer Science,3.5-4.0,$10k-20k,South,N,Y,2025-02-18
+336,21-23,Junior,Business,3.0-3.4,$10k-20k,Midwest,N,N,2025-07-07
+337,21-23,Senior,Languages,2.5-2.9,Under $5k,Midwest,N,N,2025-04-02
+338,21-23,Senior,Environmental Science,3.0-3.4,$10k-20k,Northeast,Y,Y,2025-01-29
+339,18-20,Freshman,Health Sciences,2.5-2.9,$20k+,South,Y,N,2025-01-26
+340,21-23,Junior,Engineering,2.5-2.9,$5k-10k,Northeast,N,Y,2025-03-18
+341,21-23,Senior,Health Sciences,3.0-3.4,$10k-20k,Northeast,N,N,2025-07-10
+342,21-23,Junior,Business,3.5-4.0,$20k+,Northeast,N,N,2025-02-09
+343,24-26,Graduate,Business,3.5-4.0,$10k-20k,Northeast,Y,Y,2025-06-07
+344,21-23,Senior,Languages,3.0-3.4,$5k-10k,Midwest,N,N,2025-02-19
+345,21-23,Senior,Languages,3.0-3.4,$5k-10k,South,N,N,2025-03-10
+346,21-23,Junior,Business,3.0-3.4,$5k-10k,Midwest,Y,N,2025-04-30
+347,18-20,Freshman,Environmental Science,2.5-2.9,$5k-10k,West,N,Y,2025-03-20
+348,21-23,Junior,Health Sciences,3.5-4.0,$10k-20k,Northeast,Y,N,2025-02-08
+349,18-20,Freshman,Languages,3.5-4.0,Under $5k,West,Y,N,2025-01-06
+350,24-26,Graduate,Environmental Science,3.0-3.4,$5k-10k,South,N,Y,2025-06-01
+351,21-23,Senior,Social Sciences,3.5-4.0,Under $5k,Midwest,N,N,2025-07-13
+352,21-23,Junior,Computer Science,3.5-4.0,$5k-10k,Midwest,Y,N,2025-02-16
+353,21-23,Junior,Health Sciences,3.5-4.0,$5k-10k,Northeast,N,N,2025-05-22
+354,21-23,Junior,Environmental Science,3.5-4.0,$5k-10k,West,N,N,2025-02-01
+355,21-23,Junior,Business,3.0-3.4,$5k-10k,Northeast,N,N,2025-04-04
+356,21-23,Senior,Engineering,3.5-4.0,$5k-10k,West,N,Y,2025-04-16
+357,24-26,Graduate,Business,2.5-2.9,$10k-20k,Northeast,Y,N,2025-03-04
+358,18-20,Freshman,Arts & Design,2.5-2.9,$5k-10k,Midwest,N,N,2025-06-01
+359,21-23,Junior,Languages,3.0-3.4,Under $5k,Midwest,N,N,2025-06-11
+360,27+,Graduate,Health Sciences,3.0-3.4,$10k-20k,Midwest,Y,N,2025-04-08
+361,24-26,Graduate,Languages,3.5-4.0,$10k-20k,Northeast,N,Y,2025-02-02
+362,18-20,Sophomore,Computer Science,3.0-3.4,$10k-20k,West,N,N,2025-07-02
+363,21-23,Junior,Engineering,3.0-3.4,Under $5k,Midwest,N,N,2025-05-28
+364,21-23,Senior,Arts & Design,3.5-4.0,$5k-10k,Midwest,N,N,2025-02-15
+365,21-23,Junior,Computer Science,2.5-2.9,$10k-20k,South,N,Y,2025-03-04
+366,21-23,Junior,Social Sciences,3.5-4.0,$5k-10k,Northeast,Y,Y,2025-05-21
+367,18-20,Sophomore,Social Sciences,3.0-3.4,$10k-20k,Midwest,Y,Y,2025-06-16
+368,21-23,Junior,Languages,3.5-4.0,$5k-10k,Northeast,N,N,2025-01-08
+369,18-20,Freshman,Business,3.5-4.0,$5k-10k,South,Y,N,2025-04-05
+370,21-23,Senior,Engineering,3.0-3.4,$5k-10k,Northeast,N,N,2025-03-09
+371,18-20,Freshman,Arts & Design,3.5-4.0,$10k-20k,West,N,N,2025-02-28
+372,18-20,Sophomore,Social Sciences,3.5-4.0,$5k-10k,West,Y,N,2025-08-17
+373,21-23,Senior,Arts & Design,3.0-3.4,Under $5k,Midwest,Y,N,2025-06-22
+374,21-23,Junior,Languages,3.5-4.0,$10k-20k,Midwest,N,Y,2025-05-04
+375,21-23,Junior,Environmental Science,2.5-2.9,$10k-20k,Midwest,Y,N,2025-03-15
+376,21-23,Junior,Environmental Science,3.0-3.4,$5k-10k,Northeast,Y,Y,2025-05-03
+377,24-26,Graduate,Business,3.5-4.0,$20k+,West,N,N,2025-06-16
+378,21-23,Junior,Computer Science,3.0-3.4,$10k-20k,Midwest,Y,N,2025-02-15
+379,21-23,Senior,Social Sciences,3.5-4.0,$20k+,Midwest,N,N,2025-02-15
+380,21-23,Junior,Arts & Design,3.0-3.4,$5k-10k,South,N,N,2025-07-22
+381,18-20,Sophomore,Languages,3.0-3.4,$5k-10k,West,N,N,2025-01-30
+382,18-20,Freshman,Business,3.0-3.4,$10k-20k,Midwest,N,Y,2025-06-03
+383,18-20,Freshman,Environmental Science,3.5-4.0,$5k-10k,Midwest,N,N,2025-05-01
+384,21-23,Junior,Environmental Science,3.0-3.4,$20k+,Northeast,N,N,2025-08-02
+385,21-23,Junior,Arts & Design,3.5-4.0,$20k+,Midwest,N,Y,2025-08-12
+386,21-23,Senior,Social Sciences,3.0-3.4,$5k-10k,South,N,N,2025-04-27
+387,21-23,Senior,Arts & Design,3.5-4.0,$20k+,Northeast,Y,N,2025-03-06
+388,21-23,Junior,Engineering,2.5-2.9,$5k-10k,Midwest,N,N,2025-04-14
+389,18-20,Sophomore,Languages,3.5-4.0,$20k+,Midwest,N,Y,2025-03-25
+390,18-20,Freshman,Business,3.0-3.4,$5k-10k,West,N,N,2025-02-23
+391,21-23,Senior,Health Sciences,3.5-4.0,$5k-10k,South,N,N,2025-08-14
+392,18-20,Sophomore,Engineering,2.5-2.9,Under $5k,Midwest,Y,N,2025-06-30
+393,24-26,Graduate,Languages,3.0-3.4,$5k-10k,West,Y,N,2025-08-12
+394,21-23,Junior,Engineering,3.0-3.4,$20k+,West,N,N,2025-02-25
+395,21-23,Senior,Computer Science,3.0-3.4,$5k-10k,West,Y,N,2025-07-21
+396,18-20,Sophomore,Business,3.5-4.0,$10k-20k,Midwest,N,N,2025-02-24
+397,18-20,Sophomore,Health Sciences,3.5-4.0,$10k-20k,West,N,Y,2025-07-24
+398,18-20,Sophomore,Arts & Design,3.5-4.0,$10k-20k,Midwest,N,N,2025-08-14
+399,21-23,Junior,Arts & Design,3.0-3.4,Under $5k,Midwest,N,N,2025-05-12
+400,21-23,Junior,Arts & Design,3.5-4.0,Under $5k,Midwest,N,N,2025-04-26

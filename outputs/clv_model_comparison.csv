@@ -1,0 +1,4 @@
+MODEL,R2,MAE_USD
+Linear Regression,0.177,137.79
+Random Forest,0.205,129.54
+Gradient Boosting,-0.075,139.0

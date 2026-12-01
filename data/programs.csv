@@ -1,0 +1,271 @@
+PROGRAM_ID,UNIVERSITY,COUNTRY,REGION,FIELD,PROGRAM_TYPE,LANGUAGE,EST_COST_USD,PROVIDER_TYPE,SCHOLARSHIP
+1001,University of Edinburgh,United Kingdom,Europe,Engineering,Semester,English,15320,Direct exchange,Y
+1002,University of Edinburgh,United Kingdom,Europe,Environmental Science,Semester,English,17040,Third-party,N
+1003,University of Edinburgh,United Kingdom,Europe,Health Sciences,Semester,English,19780,Third-party,Y
+1004,University of Edinburgh,United Kingdom,Europe,Arts & Design,Summer,English,8850,Third-party,N
+1005,University of Edinburgh,United Kingdom,Europe,Arts & Design,Semester,English,17580,Third-party,N
+1006,King's College London,United Kingdom,Europe,Health Sciences,Year,English,30870,Direct exchange,Y
+1007,King's College London,United Kingdom,Europe,Social Sciences,Semester,English,21150,Third-party,Y
+1008,King's College London,United Kingdom,Europe,Computer Science,Summer,English,7080,Direct exchange,Y
+1009,King's College London,United Kingdom,Europe,Social Sciences,Semester,English,17410,Direct exchange,N
+1010,King's College London,United Kingdom,Europe,Arts & Design,Year,English,31010,Third-party,Y
+1011,King's College London,United Kingdom,Europe,Languages,Semester,English,22220,Third-party,N
+1012,King's College London,United Kingdom,Europe,Engineering,Semester,English,17220,Direct exchange,N
+1013,King's College London,United Kingdom,Europe,Arts & Design,Semester,English,13740,Direct exchange,Y
+1014,Newcastle University,United Kingdom,Europe,Health Sciences,Summer,English,6700,Direct exchange,N
+1015,Newcastle University,United Kingdom,Europe,Business,Year,English,27600,Direct exchange,Y
+1016,Newcastle University,United Kingdom,Europe,Business,Semester,English,16810,Direct exchange,N
+1017,Newcastle University,United Kingdom,Europe,Environmental Science,Semester,English,21410,Third-party,Y
+1018,Newcastle University,United Kingdom,Europe,Business,Semester,English,22010,Third-party,Y
+1019,Newcastle University,United Kingdom,Europe,Health Sciences,Semester,English,13950,Direct exchange,Y
+1020,Newcastle University,United Kingdom,Europe,Health Sciences,Semester,English,17940,Direct exchange,N
+1021,Newcastle University,United Kingdom,Europe,Engineering,Summer,English,7610,Direct exchange,N
+1022,University of Manchester,United Kingdom,Europe,Environmental Science,Semester,English,20490,Third-party,N
+1023,University of Manchester,United Kingdom,Europe,Arts & Design,Semester,English,15380,Direct exchange,N
+1024,University of Manchester,United Kingdom,Europe,Social Sciences,Semester,English,17710,Direct exchange,Y
+1025,University of Manchester,United Kingdom,Europe,Health Sciences,Year,English,34670,Third-party,N
+1026,University of Manchester,United Kingdom,Europe,Engineering,Semester,English,18690,Third-party,Y
+1027,University of Manchester,United Kingdom,Europe,Arts & Design,Semester,English,15650,Direct exchange,Y
+1028,University of Manchester,United Kingdom,Europe,Languages,Summer,English,7210,Direct exchange,Y
+1029,University of Manchester,United Kingdom,Europe,Engineering,Semester,English,16580,Third-party,Y
+1030,Trinity College Dublin,Ireland,Europe,Social Sciences,Summer,English,6950,Direct exchange,N
+1031,Trinity College Dublin,Ireland,Europe,Arts & Design,Semester,English,13650,Direct exchange,N
+1032,Trinity College Dublin,Ireland,Europe,Languages,Summer,English,8100,Third-party,Y
+1033,Trinity College Dublin,Ireland,Europe,Social Sciences,Summer,English,6490,Direct exchange,N
+1034,Trinity College Dublin,Ireland,Europe,Health Sciences,Semester,English,13750,Direct exchange,N
+1035,University College Dublin,Ireland,Europe,Business,Semester,English,18790,Third-party,N
+1036,University College Dublin,Ireland,Europe,Engineering,Summer,English,6620,Direct exchange,N
+1037,University College Dublin,Ireland,Europe,Environmental Science,Semester,English,13630,Direct exchange,Y
+1038,University College Dublin,Ireland,Europe,Arts & Design,Semester,English,19310,Third-party,N
+1039,University College Dublin,Ireland,Europe,Computer Science,Year,English,31460,Third-party,N
+1040,University College Dublin,Ireland,Europe,Computer Science,Semester,English,17960,Third-party,Y
+1041,University College Dublin,Ireland,Europe,Social Sciences,Year,English,29160,Third-party,N
+1042,University College Dublin,Ireland,Europe,Languages,Summer,English,6420,Direct exchange,Y
+1043,Universitat de Barcelona,Spain,Europe,Arts & Design,Semester,English,12470,Third-party,N
+1044,Universitat de Barcelona,Spain,Europe,Environmental Science,Semester,English,9660,Direct exchange,N
+1045,Universitat de Barcelona,Spain,Europe,Environmental Science,Semester,English,14080,Third-party,N
+1046,Universitat de Barcelona,Spain,Europe,Engineering,Semester,English,11840,Direct exchange,N
+1047,Universitat de Barcelona,Spain,Europe,Languages,Year,Spanish,19600,Direct exchange,Y
+1048,Universitat de Barcelona,Spain,Europe,Languages,Semester,Spanish,13190,Third-party,N
+1049,Universidad Carlos III de Madrid,Spain,Europe,Engineering,Summer,English,4900,Direct exchange,Y
+1050,Universidad Carlos III de Madrid,Spain,Europe,Arts & Design,Year,English,22710,Third-party,N
+1051,Universidad Carlos III de Madrid,Spain,Europe,Social Sciences,Summer,English,5720,Third-party,Y
+1052,Universidad Carlos III de Madrid,Spain,Europe,Business,Semester,English,11960,Direct exchange,Y
+1053,Universidad Carlos III de Madrid,Spain,Europe,Environmental Science,Semester,English,11390,Direct exchange,N
+1054,Universidad Carlos III de Madrid,Spain,Europe,Health Sciences,Semester,English,10240,Direct exchange,N
+1055,Universidad Carlos III de Madrid,Spain,Europe,Business,Year,English,19450,Direct exchange,N
+1056,Universidad Carlos III de Madrid,Spain,Europe,Engineering,Semester,English,15650,Third-party,Y
+1057,Universidad de Salamanca,Spain,Europe,Arts & Design,Year,English,23010,Direct exchange,N
+1058,Universidad de Salamanca,Spain,Europe,Environmental Science,Year,English,23520,Third-party,N
+1059,Universidad de Salamanca,Spain,Europe,Business,Semester,English,10500,Direct exchange,N
+1060,Universidad de Salamanca,Spain,Europe,Business,Semester,English,13730,Third-party,N
+1061,Universidad de Salamanca,Spain,Europe,Languages,Year,Spanish,17950,Direct exchange,Y
+1062,Universidad de Salamanca,Spain,Europe,Engineering,Year,English,18710,Direct exchange,Y
+1063,Tecnologico de Monterrey,Mexico,Latin America,Business,Semester,English,8100,Direct exchange,N
+1064,Tecnologico de Monterrey,Mexico,Latin America,Arts & Design,Year,English,16980,Third-party,N
+1065,Tecnologico de Monterrey,Mexico,Latin America,Arts & Design,Semester,English,8220,Direct exchange,Y
+1066,Tecnologico de Monterrey,Mexico,Latin America,Health Sciences,Summer,English,3680,Direct exchange,N
+1067,Tecnologico de Monterrey,Mexico,Latin America,Health Sciences,Summer,English,3140,Direct exchange,N
+1068,Tecnologico de Monterrey,Mexico,Latin America,Engineering,Semester,English,7270,Direct exchange,N
+1069,Tecnologico de Monterrey,Mexico,Latin America,Environmental Science,Year,English,14790,Direct exchange,Y
+1070,Tecnologico de Monterrey,Mexico,Latin America,Business,Semester,English,7260,Direct exchange,Y
+1071,UNAM,Mexico,Latin America,Engineering,Year,English,13520,Direct exchange,N
+1072,UNAM,Mexico,Latin America,Computer Science,Semester,English,8540,Direct exchange,N
+1073,UNAM,Mexico,Latin America,Computer Science,Semester,English,9690,Direct exchange,N
+1074,UNAM,Mexico,Latin America,Business,Semester,English,9300,Third-party,Y
+1075,UNAM,Mexico,Latin America,Computer Science,Year,English,19340,Third-party,N
+1076,UNAM,Mexico,Latin America,Arts & Design,Year,English,14790,Direct exchange,Y
+1077,UNAM,Mexico,Latin America,Arts & Design,Semester,English,11020,Third-party,N
+1078,Sciences Po,France,Europe,Environmental Science,Semester,English,15710,Direct exchange,N
+1079,Sciences Po,France,Europe,Languages,Semester,French,14630,Direct exchange,Y
+1080,Sciences Po,France,Europe,Business,Semester,English,13250,Direct exchange,N
+1081,Sciences Po,France,Europe,Engineering,Semester,English,18800,Third-party,Y
+1082,Sciences Po,France,Europe,Languages,Summer,French,6090,Direct exchange,Y
+1083,Universite Paris-Saclay,France,Europe,Health Sciences,Semester,English,14000,Direct exchange,N
+1084,Universite Paris-Saclay,France,Europe,Arts & Design,Semester,English,14320,Direct exchange,N
+1085,Universite Paris-Saclay,France,Europe,Business,Summer,English,6920,Direct exchange,N
+1086,Universite Paris-Saclay,France,Europe,Engineering,Summer,English,7250,Third-party,N
+1087,Universite Paris-Saclay,France,Europe,Engineering,Semester,English,17700,Third-party,N
+1088,Universite Paris-Saclay,France,Europe,Engineering,Summer,English,6850,Direct exchange,N
+1089,Universite Paris-Saclay,France,Europe,Social Sciences,Semester,English,17460,Third-party,N
+1090,Universita di Bologna,Italy,Europe,Health Sciences,Summer,English,5870,Direct exchange,N
+1091,Universita di Bologna,Italy,Europe,Health Sciences,Summer,English,6900,Third-party,N
+1092,Universita di Bologna,Italy,Europe,Computer Science,Summer,English,6280,Direct exchange,N
+1093,Universita di Bologna,Italy,Europe,Health Sciences,Year,English,22300,Direct exchange,Y
+1094,Universita di Bologna,Italy,Europe,Social Sciences,Summer,English,7090,Third-party,Y
+1095,Universita di Bologna,Italy,Europe,Languages,Semester,Italian,12670,Direct exchange,N
+1096,Universita di Bologna,Italy,Europe,Health Sciences,Semester,English,12420,Direct exchange,N
+1097,Sapienza Universita di Roma,Italy,Europe,Computer Science,Semester,English,15400,Third-party,N
+1098,Sapienza Universita di Roma,Italy,Europe,Business,Summer,English,6610,Third-party,N
+1099,Sapienza Universita di Roma,Italy,Europe,Environmental Science,Semester,English,13440,Direct exchange,N
+1100,Sapienza Universita di Roma,Italy,Europe,Engineering,Year,English,24390,Direct exchange,N
+1101,Sapienza Universita di Roma,Italy,Europe,Arts & Design,Year,English,29140,Third-party,Y
+1102,Sapienza Universita di Roma,Italy,Europe,Computer Science,Semester,English,14190,Direct exchange,Y
+1103,Technical University of Munich,Germany,Europe,Environmental Science,Semester,English,15200,Third-party,N
+1104,Technical University of Munich,Germany,Europe,Business,Semester,English,12160,Direct exchange,Y
+1105,Technical University of Munich,Germany,Europe,Computer Science,Semester,English,12160,Direct exchange,Y
+1106,Technical University of Munich,Germany,Europe,Social Sciences,Semester,English,14640,Third-party,Y
+1107,Technical University of Munich,Germany,Europe,Computer Science,Semester,English,14480,Third-party,N
+1108,Technical University of Munich,Germany,Europe,Computer Science,Year,English,20010,Direct exchange,Y
+1109,Technical University of Munich,Germany,Europe,Languages,Semester,German,14740,Third-party,Y
+1110,Technical University of Munich,Germany,Europe,Languages,Semester,German,11830,Direct exchange,N
+1111,Humboldt University of Berlin,Germany,Europe,Social Sciences,Semester,English,15220,Third-party,Y
+1112,Humboldt University of Berlin,Germany,Europe,Environmental Science,Semester,English,10570,Direct exchange,N
+1113,Humboldt University of Berlin,Germany,Europe,Arts & Design,Semester,English,13520,Third-party,N
+1114,Humboldt University of Berlin,Germany,Europe,Arts & Design,Year,English,22420,Direct exchange,Y
+1115,Humboldt University of Berlin,Germany,Europe,Environmental Science,Year,English,20640,Direct exchange,Y
+1116,Humboldt University of Berlin,Germany,Europe,Business,Summer,English,7210,Third-party,N
+1117,University of Amsterdam,Netherlands,Europe,Environmental Science,Year,English,31200,Third-party,Y
+1118,University of Amsterdam,Netherlands,Europe,Social Sciences,Semester,English,12030,Direct exchange,N
+1119,University of Amsterdam,Netherlands,Europe,Computer Science,Semester,English,16880,Third-party,Y
+1120,University of Amsterdam,Netherlands,Europe,Business,Semester,English,16900,Third-party,Y
+1121,University of Amsterdam,Netherlands,Europe,Engineering,Year,English,20860,Direct exchange,Y
+1122,University of Amsterdam,Netherlands,Europe,Business,Year,English,22400,Direct exchange,N
+1123,University of Amsterdam,Netherlands,Europe,Arts & Design,Year,English,29350,Third-party,N
+1124,University of Amsterdam,Netherlands,Europe,Arts & Design,Year,English,24030,Direct exchange,N
+1125,Maastricht University,Netherlands,Europe,Health Sciences,Semester,English,13580,Direct exchange,N
+1126,Maastricht University,Netherlands,Europe,Languages,Year,Dutch,27240,Third-party,N
+1127,Maastricht University,Netherlands,Europe,Computer Science,Summer,English,5280,Direct exchange,Y
+1128,Maastricht University,Netherlands,Europe,Business,Summer,English,5960,Direct exchange,N
+1129,Maastricht University,Netherlands,Europe,Arts & Design,Semester,English,13300,Direct exchange,Y
+1130,Maastricht University,Netherlands,Europe,Social Sciences,Semester,English,13800,Direct exchange,N
+1131,Maastricht University,Netherlands,Europe,Business,Semester,English,10900,Direct exchange,N
+1132,University of Copenhagen,Denmark,Europe,Business,Semester,English,12850,Direct exchange,N
+1133,University of Copenhagen,Denmark,Europe,Engineering,Summer,English,6430,Direct exchange,Y
+1134,University of Copenhagen,Denmark,Europe,Business,Semester,English,15740,Direct exchange,N
+1135,University of Copenhagen,Denmark,Europe,Social Sciences,Summer,English,6940,Direct exchange,Y
+1136,University of Copenhagen,Denmark,Europe,Engineering,Semester,English,13860,Direct exchange,Y
+1137,University of Copenhagen,Denmark,Europe,Languages,Semester,Danish,21010,Third-party,N
+1138,University of Copenhagen,Denmark,Europe,Engineering,Year,English,29780,Direct exchange,N
+1139,University of Copenhagen,Denmark,Europe,Engineering,Summer,English,9200,Third-party,N
+1140,Technical University of Denmark,Denmark,Europe,Languages,Summer,Danish,6200,Direct exchange,Y
+1141,Technical University of Denmark,Denmark,Europe,Environmental Science,Semester,English,16620,Third-party,N
+1142,Technical University of Denmark,Denmark,Europe,Environmental Science,Semester,English,15570,Direct exchange,N
+1143,Technical University of Denmark,Denmark,Europe,Languages,Summer,Danish,8750,Third-party,Y
+1144,Technical University of Denmark,Denmark,Europe,Engineering,Summer,English,6950,Direct exchange,Y
+1145,Lund University,Sweden,Europe,Environmental Science,Semester,English,15840,Third-party,N
+1146,Lund University,Sweden,Europe,Arts & Design,Semester,English,15350,Direct exchange,N
+1147,Lund University,Sweden,Europe,Environmental Science,Semester,English,14260,Third-party,Y
+1148,Lund University,Sweden,Europe,Arts & Design,Semester,English,19060,Third-party,N
+1149,Lund University,Sweden,Europe,Business,Semester,English,16430,Third-party,Y
+1150,KTH Royal Institute of Technology,Sweden,Europe,Computer Science,Semester,English,14110,Direct exchange,Y
+1151,KTH Royal Institute of Technology,Sweden,Europe,Environmental Science,Summer,English,5350,Direct exchange,Y
+1152,KTH Royal Institute of Technology,Sweden,Europe,Engineering,Semester,English,12600,Direct exchange,N
+1153,KTH Royal Institute of Technology,Sweden,Europe,Computer Science,Semester,English,19440,Third-party,N
+1154,KTH Royal Institute of Technology,Sweden,Europe,Business,Semester,English,17520,Third-party,N
+1155,KTH Royal Institute of Technology,Sweden,Europe,Business,Year,English,32490,Third-party,Y
+1156,University of Tokyo,Japan,Asia,Social Sciences,Semester,English,19390,Third-party,N
+1157,University of Tokyo,Japan,Asia,Social Sciences,Semester,English,13010,Direct exchange,Y
+1158,University of Tokyo,Japan,Asia,Environmental Science,Summer,English,7020,Third-party,Y
+1159,University of Tokyo,Japan,Asia,Environmental Science,Summer,English,5590,Direct exchange,N
+1160,University of Tokyo,Japan,Asia,Environmental Science,Summer,English,5580,Direct exchange,N
+1161,University of Tokyo,Japan,Asia,Computer Science,Summer,English,6470,Direct exchange,N
+1162,University of Tokyo,Japan,Asia,Engineering,Semester,English,13500,Direct exchange,Y
+1163,Waseda University,Japan,Asia,Engineering,Summer,English,8150,Third-party,N
+1164,Waseda University,Japan,Asia,Arts & Design,Semester,English,14950,Direct exchange,Y
+1165,Waseda University,Japan,Asia,Languages,Semester,Japanese,12850,Direct exchange,Y
+1166,Waseda University,Japan,Asia,Arts & Design,Summer,English,6250,Direct exchange,N
+1167,Waseda University,Japan,Asia,Arts & Design,Semester,English,12240,Direct exchange,N
+1168,Yonsei University,South Korea,Asia,Business,Semester,English,13370,Third-party,N
+1169,Yonsei University,South Korea,Asia,Languages,Semester,Korean,11190,Third-party,N
+1170,Yonsei University,South Korea,Asia,Environmental Science,Semester,English,14530,Third-party,N
+1171,Yonsei University,South Korea,Asia,Environmental Science,Summer,English,4130,Direct exchange,N
+1172,Yonsei University,South Korea,Asia,Arts & Design,Semester,English,11640,Direct exchange,Y
+1173,Yonsei University,South Korea,Asia,Arts & Design,Summer,English,5910,Third-party,Y
+1174,Korea University,South Korea,Asia,Arts & Design,Semester,English,10760,Direct exchange,N
+1175,Korea University,South Korea,Asia,Business,Semester,English,12250,Third-party,N
+1176,Korea University,South Korea,Asia,Engineering,Semester,English,9530,Direct exchange,N
+1177,Korea University,South Korea,Asia,Arts & Design,Summer,English,5760,Third-party,Y
+1178,Korea University,South Korea,Asia,Social Sciences,Semester,English,9330,Direct exchange,N
+1179,Korea University,South Korea,Asia,Business,Semester,English,12030,Direct exchange,Y
+1180,Korea University,South Korea,Asia,Engineering,Semester,English,10920,Third-party,Y
+1181,National University of Singapore,Singapore,Asia,Health Sciences,Summer,English,6650,Direct exchange,N
+1182,National University of Singapore,Singapore,Asia,Computer Science,Semester,English,13860,Direct exchange,N
+1183,National University of Singapore,Singapore,Asia,Environmental Science,Summer,English,6550,Direct exchange,N
+1184,National University of Singapore,Singapore,Asia,Social Sciences,Year,English,24810,Direct exchange,N
+1185,National University of Singapore,Singapore,Asia,Business,Summer,English,7550,Third-party,Y
+1186,Nanyang Technological University,Singapore,Asia,Arts & Design,Summer,English,6630,Direct exchange,Y
+1187,Nanyang Technological University,Singapore,Asia,Languages,Semester,English,14290,Direct exchange,N
+1188,Nanyang Technological University,Singapore,Asia,Business,Semester,English,14300,Direct exchange,N
+1189,Nanyang Technological University,Singapore,Asia,Health Sciences,Year,English,32410,Third-party,N
+1190,Nanyang Technological University,Singapore,Asia,Engineering,Summer,English,6170,Direct exchange,N
+1191,University of Melbourne,Australia,Oceania,Business,Year,English,33230,Direct exchange,N
+1192,University of Melbourne,Australia,Oceania,Languages,Semester,English,19000,Direct exchange,N
+1193,University of Melbourne,Australia,Oceania,Environmental Science,Summer,English,7620,Direct exchange,Y
+1194,University of Melbourne,Australia,Oceania,Social Sciences,Year,English,39870,Third-party,N
+1195,University of Melbourne,Australia,Oceania,Business,Year,English,35850,Direct exchange,Y
+1196,UNSW Sydney,Australia,Oceania,Health Sciences,Semester,English,18350,Direct exchange,N
+1197,UNSW Sydney,Australia,Oceania,Business,Semester,English,17330,Direct exchange,N
+1198,UNSW Sydney,Australia,Oceania,Business,Summer,English,10640,Third-party,N
+1199,UNSW Sydney,Australia,Oceania,Engineering,Semester,English,15730,Direct exchange,N
+1200,UNSW Sydney,Australia,Oceania,Languages,Semester,English,23370,Third-party,N
+1201,UNSW Sydney,Australia,Oceania,Arts & Design,Semester,English,19150,Direct exchange,Y
+1202,University of Auckland,New Zealand,Oceania,Languages,Semester,English,15580,Direct exchange,N
+1203,University of Auckland,New Zealand,Oceania,Arts & Design,Summer,English,6190,Direct exchange,Y
+1204,University of Auckland,New Zealand,Oceania,Business,Summer,English,5900,Direct exchange,N
+1205,University of Auckland,New Zealand,Oceania,Languages,Year,English,25620,Direct exchange,N
+1206,University of Auckland,New Zealand,Oceania,Health Sciences,Summer,English,8870,Third-party,Y
+1207,University of Auckland,New Zealand,Oceania,Languages,Summer,English,6640,Direct exchange,N
+1208,University of Auckland,New Zealand,Oceania,Health Sciences,Summer,English,7280,Direct exchange,N
+1209,University of Otago,New Zealand,Oceania,Engineering,Summer,English,6500,Direct exchange,Y
+1210,University of Otago,New Zealand,Oceania,Arts & Design,Summer,English,9260,Third-party,N
+1211,University of Otago,New Zealand,Oceania,Social Sciences,Semester,English,20280,Third-party,Y
+1212,University of Otago,New Zealand,Oceania,Business,Summer,English,7540,Direct exchange,Y
+1213,University of Otago,New Zealand,Oceania,Social Sciences,Semester,English,16110,Direct exchange,Y
+1214,University of Otago,New Zealand,Oceania,Computer Science,Summer,English,7960,Direct exchange,Y
+1215,University of Otago,New Zealand,Oceania,Languages,Summer,English,7440,Direct exchange,N
+1216,University of Otago,New Zealand,Oceania,Engineering,Summer,English,6750,Direct exchange,N
+1217,McGill University,Canada,North America,Business,Summer,English,6690,Third-party,N
+1218,McGill University,Canada,North America,Languages,Summer,English,5230,Direct exchange,N
+1219,McGill University,Canada,North America,Health Sciences,Semester,English,12790,Third-party,N
+1220,McGill University,Canada,North America,Environmental Science,Year,English,22310,Direct exchange,N
+1221,McGill University,Canada,North America,Health Sciences,Year,English,21040,Direct exchange,N
+1222,McGill University,Canada,North America,Business,Semester,English,10870,Direct exchange,N
+1223,McGill University,Canada,North America,Environmental Science,Semester,English,11930,Direct exchange,N
+1224,University of British Columbia,Canada,North America,Engineering,Semester,English,12550,Direct exchange,Y
+1225,University of British Columbia,Canada,North America,Arts & Design,Semester,English,10200,Direct exchange,N
+1226,University of British Columbia,Canada,North America,Health Sciences,Year,English,21500,Direct exchange,Y
+1227,University of British Columbia,Canada,North America,Health Sciences,Year,English,16780,Direct exchange,N
+1228,University of British Columbia,Canada,North America,Health Sciences,Year,English,22900,Direct exchange,Y
+1229,Universidade de Sao Paulo,Brazil,Latin America,Arts & Design,Semester,English,9210,Direct exchange,N
+1230,Universidade de Sao Paulo,Brazil,Latin America,Computer Science,Semester,English,9570,Direct exchange,N
+1231,Universidade de Sao Paulo,Brazil,Latin America,Engineering,Summer,English,4330,Third-party,N
+1232,Universidade de Sao Paulo,Brazil,Latin America,Arts & Design,Summer,English,3390,Direct exchange,Y
+1233,Universidade de Sao Paulo,Brazil,Latin America,Environmental Science,Summer,English,4770,Third-party,N
+1234,Universidade de Sao Paulo,Brazil,Latin America,Engineering,Year,English,15580,Direct exchange,Y
+1235,Universidade de Sao Paulo,Brazil,Latin America,Business,Semester,English,7060,Direct exchange,Y
+1236,Universidade de Sao Paulo,Brazil,Latin America,Computer Science,Semester,English,10490,Third-party,Y
+1237,University of Cape Town,South Africa,Africa,Health Sciences,Summer,English,5330,Third-party,Y
+1238,University of Cape Town,South Africa,Africa,Social Sciences,Summer,English,4460,Direct exchange,N
+1239,University of Cape Town,South Africa,Africa,Business,Semester,English,11450,Third-party,Y
+1240,University of Cape Town,South Africa,Africa,Languages,Summer,English,5650,Third-party,N
+1241,University of Cape Town,South Africa,Africa,Computer Science,Semester,English,9390,Direct exchange,N
+1242,University of Cape Town,South Africa,Africa,Social Sciences,Year,English,15770,Direct exchange,Y
+1243,University of Cape Town,South Africa,Africa,Arts & Design,Semester,English,11260,Third-party,N
+1244,University of Cape Town,South Africa,Africa,Environmental Science,Year,English,22990,Third-party,N
+1245,Ashoka University,India,Asia,Languages,Semester,English,6890,Direct exchange,N
+1246,Ashoka University,India,Asia,Social Sciences,Semester,English,6760,Direct exchange,N
+1247,Ashoka University,India,Asia,Business,Summer,English,3100,Direct exchange,N
+1248,Ashoka University,India,Asia,Social Sciences,Year,English,11980,Direct exchange,N
+1249,Ashoka University,India,Asia,Health Sciences,Year,English,12450,Direct exchange,N
+1250,Ashoka University,India,Asia,Engineering,Semester,English,7230,Direct exchange,N
+1251,Ashoka University,India,Asia,Business,Summer,English,4020,Third-party,Y
+1252,University of Delhi,India,Asia,Computer Science,Summer,English,4160,Third-party,N
+1253,University of Delhi,India,Asia,Health Sciences,Summer,English,4230,Third-party,N
+1254,University of Delhi,India,Asia,Languages,Summer,English,3020,Direct exchange,N
+1255,University of Delhi,India,Asia,Environmental Science,Semester,English,6930,Direct exchange,N
+1256,University of Delhi,India,Asia,Arts & Design,Semester,English,9130,Third-party,N
+1257,Charles University,Czech Republic,Europe,Arts & Design,Year,English,21410,Third-party,Y
+1258,Charles University,Czech Republic,Europe,Social Sciences,Year,English,19480,Third-party,N
+1259,Charles University,Czech Republic,Europe,Business,Summer,English,4330,Direct exchange,Y
+1260,Charles University,Czech Republic,Europe,Languages,Semester,Czech,8590,Direct exchange,N
+1261,Charles University,Czech Republic,Europe,Engineering,Summer,English,4210,Direct exchange,Y
+1262,Charles University,Czech Republic,Europe,Health Sciences,Summer,English,6070,Third-party,N
+1263,Charles University,Czech Republic,Europe,Environmental Science,Semester,English,10970,Direct exchange,N
+1264,Chulalongkorn University,Thailand,Asia,Environmental Science,Summer,English,3040,Direct exchange,N
+1265,Chulalongkorn University,Thailand,Asia,Computer Science,Semester,English,7730,Direct exchange,N
+1266,Chulalongkorn University,Thailand,Asia,Social Sciences,Semester,English,9160,Third-party,N
+1267,Chulalongkorn University,Thailand,Asia,Arts & Design,Semester,English,8280,Third-party,N
+1268,Chulalongkorn University,Thailand,Asia,Engineering,Semester,English,6870,Direct exchange,Y
+1269,Chulalongkorn University,Thailand,Asia,Computer Science,Summer,English,4040,Direct exchange,N
+1270,Chulalongkorn University,Thailand,Asia,Health Sciences,Year,English,12340,Direct exchange,N
