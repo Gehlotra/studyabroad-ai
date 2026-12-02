@@ -20,9 +20,10 @@ from sqlalchemy.engine import URL
 
 ROOT = Path(__file__).resolve().parent.parent
 metadata = MetaData()
+# "sa_" prefix keeps these tables separate from older tables already in the database
 
 students = Table(
-    "students", metadata,
+    "sa_students", metadata,
     Column("STUDENT_ID", Integer, primary_key=True, autoincrement=False),
     Column("AGE_RANGE", String(10)),
     Column("YEAR_IN_SCHOOL", String(20)),
@@ -36,7 +37,7 @@ students = Table(
 )
 
 programs = Table(
-    "programs", metadata,
+    "sa_programs", metadata,
     Column("PROGRAM_ID", Integer, primary_key=True, autoincrement=False),
     Column("UNIVERSITY", String(100)),
     Column("COUNTRY", String(50)),
@@ -50,7 +51,7 @@ programs = Table(
 )
 
 interactions = Table(
-    "interactions", metadata,
+    "sa_interactions", metadata,
     Column("SESSION_NUM", Integer),
     Column("STUDENT_ID", Integer),
     Column("PROGRAM_ID", Integer),
@@ -162,7 +163,7 @@ def load_dataframe(name, df, mode):
             ids = df[key].astype(int).tolist()
             for i in range(0, len(ids), 1000):
                 conn.execute(delete(table).where(table.c[key].in_(ids[i:i + 1000])))
-    df.to_sql(name, eng, if_exists="append", index=False, method="multi",
+    df.to_sql(table.name, eng, if_exists="append", index=False, method="multi",
               chunksize=_chunk_size(len(df.columns)))
     load_joined.clear()
     return len(df)
