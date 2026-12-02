@@ -21,8 +21,8 @@ st.markdown(
     """
 - Data: students (like retail households), programs (like products), interactions (like transactions).
   Only the last 7 days of Aug, Sep, Oct, Nov and Dec are used.
-- Cloud: Azure SQL Database stores the data; Azure App Service runs this Streamlit app; code lives on GitHub
-  and deploys automatically.
+- Cloud: Azure SQL Database stores the data, an Azure Virtual Machine (Ubuntu) runs this Streamlit app, and the code
+  is on GitHub. The VM pulls updates from GitHub.
 - Analytics: Random Forest for CLV, rule-based + logistic regression for churn, Apriori for basket analysis,
   and live exchange-rate data from the Frankfurter API for forecasting.
 """
