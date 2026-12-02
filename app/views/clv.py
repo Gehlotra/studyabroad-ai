@@ -23,9 +23,9 @@ st.subheader("Predicting Customer Lifetime Value (CLV)")
 st.markdown(
     """
 **How can we predict which students will generate the most long-term revenue?** CLV here is the money a student spends
-through the platform (application fees and booking deposits). We take what each student did in Aug–Oct (sessions, saves,
+through the platform (application fees and booking deposits). We take what each student did in Aug-Oct (sessions, saves,
 applications, time spent, cost of programs viewed) plus who they are (year, budget, first-gen, premium) and train a model
-to predict their spending in Nov–Dec. Students with the highest predicted value get priority support.
+to predict their spending in Nov-Dec. Students with the highest predicted value get priority support.
 
 **Why Random Forest:** it had the best accuracy of the three in 5-fold cross-validation, works with both number and
 category columns, catches non-linear patterns, stays stable

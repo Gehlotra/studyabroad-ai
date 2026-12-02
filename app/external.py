@@ -3,8 +3,8 @@ External data for requirement #9: daily exchange rates from the free Frankfurter
 (https://frankfurter.dev, no API key; rates come from central banks such as the ECB).
 
 USD_STRENGTH = rate on a day / average rate over Aug-Dec for that currency.
-  > 1.0  -> the dollar buys more local currency than usual (destination is cheaper for US students)
-  < 1.0  -> the dollar is weaker than usual
+  above 1.0: the dollar buys more local currency than usual (destination is cheaper for US students)
+  below 1.0: the dollar is weaker than usual
 """
 import os
 

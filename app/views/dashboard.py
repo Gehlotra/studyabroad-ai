@@ -120,9 +120,9 @@ peak = trend.groupby("WINDOW", observed=True)["Views"].sum().idxmax()
 best_band = rate.sort_values("Apply rate (%)", ascending=False).iloc[0]
 st.markdown(
     f"""
-- Interest peaks in **{peak}**, right before spring application deadlines, so that's when reminders and advisor time matter most.
-- **{top.iloc[0]['COUNTRY']}** and **{top.iloc[1]['COUNTRY']}** get the most views; these destinations deserve the most complete program pages.
-- The **{best_band['BAND']}** cost band converts best ({best_band['Apply rate (%)']:.1f} applications per 100 views). Highlighting scholarships on expensive programs could lift their conversion.
+- Interest peaks in {peak}, right before spring application deadlines, so that's when reminders and advisor time matter most.
+- {top.iloc[0]['COUNTRY']} and {top.iloc[1]['COUNTRY']} get the most views; these destinations deserve the most complete program pages.
+- The {best_band['BAND']} cost band converts best ({best_band['Apply rate (%)']:.1f} applications per 100 views). Highlighting scholarships on expensive programs could lift their conversion.
 - Premium members spend more per student, so premium features (deadline alerts, saved comparisons) are worth promoting.
 """
 )

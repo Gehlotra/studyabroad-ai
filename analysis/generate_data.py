@@ -2,9 +2,9 @@
 Generates the three StudyAbroad AI datasets (synthetic, for the class project).
 
 Structure mirrors the retail case study:
-  students.csv      <-> 400_households.csv
-  programs.csv      <-> 400_products.csv
-  interactions.csv  <-> 400_transactions.csv
+  students.csv      is like 400_households.csv
+  programs.csv      is like 400_products.csv
+  interactions.csv  is like 400_transactions.csv
 
 Interactions only fall in the last 7 days of Aug, Sep, Oct, Nov and Dec 2025,
 matching the assignment's date rule.
@@ -39,7 +39,7 @@ SEASON = {"Aug": 0.8, "Sep": 1.0, "Oct": 1.25, "Nov": 1.2, "Dec": 0.7}
 FIELDS = ["Business", "Engineering", "Computer Science", "Health Sciences",
           "Arts & Design", "Languages", "Environmental Science", "Social Sciences"]
 
-# country -> (region, language, cost level in USD for one semester, cluster)
+# country: (region, language, cost level in USD for one semester, cluster)
 COUNTRIES = {
     "United Kingdom": ("Europe", "English", 16000, "UK-Ireland"),
     "Ireland": ("Europe", "English", 14500, "UK-Ireland"),

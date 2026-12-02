@@ -47,7 +47,7 @@ pd.concat([top_country, top_field]).to_csv(OUT / "basket_rules.csv", index=False
 print("Top country rules:\n", top_country.head(10).to_string(index=False))
 print("\nTop field rules:\n", top_field.head(8).to_string(index=False))
 
-# program pairs saved in the same session -> "students who saved X also saved Y"
+# program pairs saved in the same session, i.e. "students who saved X also saved Y"
 saves = df[df["ACTION"] == "Save"].groupby("SESSION_NUM")["PROGRAM_ID"].apply(lambda s: sorted(set(s)))
 pair_counts = Counter(p for progs in saves for p in combinations(progs, 2))
 name = programs.set_index("PROGRAM_ID").apply(lambda r: f"#{r.name} {r.UNIVERSITY} ({r.FIELD}, {r.PROGRAM_TYPE})", axis=1)
@@ -81,7 +81,7 @@ fig.savefig(OUT / "basket_country_heatmap.png")
 
 # --- Chart 2: top 10 country rules by lift
 t = top_country.drop_duplicates(subset=["LIFT", "SUPPORT"]).head(10).iloc[::-1]
-labels = [f"{a} -> {c}" for a, c in zip(t["ANTECEDENT"], t["CONSEQUENT"])]
+labels = [f"{a} & {c}" for a, c in zip(t["ANTECEDENT"], t["CONSEQUENT"])]
 fig, ax = plt.subplots(figsize=(7, 4.2))
 ax.barh(labels, t["LIFT"], color=BLUE, height=0.6)
 for yv, (lv, cf) in enumerate(zip(t["LIFT"], t["CONFIDENCE"])):

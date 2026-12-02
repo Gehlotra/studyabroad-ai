@@ -2,14 +2,14 @@
 StudyAbroad AI - main entry point.
 
 Run locally:   streamlit run app/streamlit_app.py
-On Azure:      startup command  ->  bash startup.sh
+On the Azure VM: runs as a systemd service (see deploy/setup_vm.sh)
 """
 import streamlit as st
 
 from auth import log_in, sign_up
 from db import ensure_seed_data, get_engine, using_azure
 
-st.set_page_config(page_title="StudyAbroad AI", page_icon=":earth_africa:", layout="wide")
+st.set_page_config(page_title="StudyAbroad AI", layout="wide")
 
 get_engine()
 ensure_seed_data()
@@ -46,21 +46,21 @@ def login_page():
 
 
 if "user" not in st.session_state:
-    nav = st.navigation([st.Page(login_page, title="Log in", icon=":material/login:")])
+    nav = st.navigation([st.Page(login_page, title="Log in")])
 else:
     pages = {
         "Data": [
-            st.Page("views/home.py", title="Home", icon=":material/home:", default=True),
-            st.Page("views/student_10.py", title="Student 10 data pull", icon=":material/person:"),
-            st.Page("views/search.py", title="Search a student", icon=":material/search:"),
-            st.Page("views/upload.py", title="Upload data", icon=":material/upload:"),
+            st.Page("views/home.py", title="Home", default=True),
+            st.Page("views/student_10.py", title="Student 10 data pull"),
+            st.Page("views/search.py", title="Search a student"),
+            st.Page("views/upload.py", title="Upload data"),
         ],
         "Analytics": [
-            st.Page("views/dashboard.py", title="Dashboard", icon=":material/monitoring:"),
-            st.Page("views/basket.py", title="Basket analysis", icon=":material/shopping_basket:"),
-            st.Page("views/churn.py", title="Churn analysis", icon=":material/person_remove:"),
-            st.Page("views/clv.py", title="CLV (ML)", icon=":material/insights:"),
-            st.Page("views/forecast.py", title="Exchange rates & forecast", icon=":material/currency_exchange:"),
+            st.Page("views/dashboard.py", title="Dashboard"),
+            st.Page("views/basket.py", title="Basket analysis"),
+            st.Page("views/churn.py", title="Churn analysis"),
+            st.Page("views/clv.py", title="CLV (ML)"),
+            st.Page("views/forecast.py", title="Exchange rates & forecast"),
         ],
     }
     nav = st.navigation(pages)

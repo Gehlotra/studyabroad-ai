@@ -34,13 +34,13 @@ strength = daily_strength(rates)
 daily, cw = build_country_windows(joined, strength)
 model, r2, coefs, nxt = fit_and_forecast(cw, strength)
 
-st.markdown("**USD strength** = today's rate ÷ the average rate for Aug–Dec 2025. Above 1.0 means the dollar buys more "
+st.markdown("USD strength = today's rate divided by the average rate for Aug-Dec 2025. Above 1.0 means the dollar buys more "
             "than usual, so that destination is cheaper for a US student.")
 
 # 1. USD strength over time for a few currencies
 show = st.multiselect("Currencies to plot", sorted(set(CURRENCY.values())), default=["EUR", "GBP", "JPY", "AUD"])
 s = strength[strength["CURRENCY"].isin(show)]
-fig = px.line(s, x="DATE", y="USD_STRENGTH", color="CURRENCY", title="USD strength against each currency, Aug–Dec 2025",
+fig = px.line(s, x="DATE", y="USD_STRENGTH", color="CURRENCY", title="USD strength against each currency, Aug-Dec 2025",
               color_discrete_sequence=[BLUE, ORANGE, AQUA, YELLOW, "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"])
 fig.add_hline(y=1.0, line_dash="dot", line_color="gray")
 fig.update_layout(height=340, margin=dict(l=10, r=10, t=40, b=10), legend_title_text="")
@@ -94,15 +94,15 @@ direction = "more" if corr > 0 else "fewer"
 st.subheader("What it means")
 st.markdown(
     f"""
-- **Model:** linear regression, views = country baseline + time trend + USD strength, forecasting January using each
+- Model: linear regression, views = country baseline + time trend + USD strength, forecasting January using each
   country's latest exchange rate.
-- **Finding:** the within-country correlation is **{corr:+.2f}**: when the dollar is stronger against a destination's
+- Finding: the within-country correlation is {corr:+.2f}. When the dollar is stronger against a destination's
   currency, that destination gets slightly {direction} views. The effect is {'small' if abs(corr) < 0.3 else 'noticeable'}
-  next to the seasonal pattern (Oct–Nov peak), so season matters more than exchange rates. Because the activity data is synthetic,
+  next to the seasonal pattern (Oct-Nov peak), so season matters more than exchange rates. Because the activity data is synthetic,
   treat this as a demonstration of the method, not a real-world result.
-- **Inventory planning:** expect demand to fall after the November peak; plan advisor hours and info sessions for Sep–Nov.
-- **Promotions:** when the dollar is strong against a currency, promote that country ("Japan is 8% cheaper than usual").
-- **Product availability:** keep program pages for high-forecast countries complete and up to date before peak months.
-- **Customer experience:** show costs in USD at today's rate, so students see the real price.
+- Inventory planning: expect demand to fall after the November peak; plan advisor hours and info sessions for Sep-Nov.
+- Promotions: when the dollar is strong against a currency, promote that country ("Japan is 8% cheaper than usual").
+- Product availability: keep program pages for high-forecast countries complete and up to date before peak months.
+- Customer experience: show costs in USD at today's rate, so students see the real price.
 """
 )

@@ -3,7 +3,7 @@ Database layer.
 
 - On Azure: connects to Azure SQL Database using the settings
   AZURE_SQL_SERVER, AZURE_SQL_DATABASE, AZURE_SQL_USER, AZURE_SQL_PASSWORD
-  (set them in App Service -> Settings -> Environment variables).
+  (on the VM they are saved in /etc/studyabroad.env).
 - On your own computer (no settings): uses a local SQLite file, data/local.db,
   so you can test the app without Azure.
 """

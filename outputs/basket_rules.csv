@@ -5,14 +5,14 @@ COUNTRY,New Zealand,Australia,0.062,0.451,4.436
 COUNTRY,Australia,New Zealand,0.062,0.612,4.436
 COUNTRY,South Korea,Singapore,0.063,0.477,3.848
 COUNTRY,Singapore,South Korea,0.063,0.506,3.848
-COUNTRY,Singapore,Japan,0.067,0.544,3.773
 COUNTRY,Japan,Singapore,0.067,0.467,3.773
+COUNTRY,Singapore,Japan,0.067,0.544,3.773
 COUNTRY,South Africa,India,0.024,0.357,3.693
 COUNTRY,India,South Africa,0.024,0.243,3.693
-COUNTRY,Japan,South Korea,0.063,0.437,3.325
 COUNTRY,South Korea,Japan,0.063,0.479,3.325
+COUNTRY,Japan,South Korea,0.063,0.437,3.325
 COUNTRY,France,Czech Republic,0.071,0.416,2.996
 COUNTRY,Czech Republic,France,0.071,0.514,2.996
-COUNTRY,Spain,Mexico,0.091,0.432,2.966
+COUNTRY,Mexico,Spain,0.091,0.622,2.966
 FIELD,Computer Science,Arts & Design,0.089,0.344,1.075
 FIELD,Arts & Design,Computer Science,0.089,0.278,1.075

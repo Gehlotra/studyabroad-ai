@@ -3,8 +3,8 @@ import streamlit as st
 from db import household_view, student_profile
 
 st.title("Search a student")
-st.caption("Enter a STUDENT_ID to pull that student's joined data (students + interactions + programs), sorted by "
-           "STUDENT_ID → SESSION_NUM → DATE → PROGRAM_ID → COUNTRY → FIELD.")
+st.caption("Enter a STUDENT_ID to see that student's data from all three tables, sorted by "
+           "STUDENT_ID, SESSION_NUM, DATE, PROGRAM_ID, COUNTRY, FIELD.")
 
 with st.form("search"):
     sid = st.number_input("STUDENT_ID", min_value=1, step=1, value=10)

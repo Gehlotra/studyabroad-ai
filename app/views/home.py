@@ -19,11 +19,11 @@ c3.metric("Interactions", f"{counts['interactions']:,}")
 st.subheader("How it's built")
 st.markdown(
     """
-- **Data:** students (like retail households), programs (like products), interactions (like transactions).
+- Data: students (like retail households), programs (like products), interactions (like transactions).
   Only the last 7 days of Aug, Sep, Oct, Nov and Dec are used.
-- **Cloud:** Azure SQL Database stores the data; Azure App Service runs this Streamlit app; code lives on GitHub
+- Cloud: Azure SQL Database stores the data; Azure App Service runs this Streamlit app; code lives on GitHub
   and deploys automatically.
-- **Analytics:** Random Forest for CLV, rule-based + logistic regression for churn, Apriori for basket analysis,
+- Analytics: Random Forest for CLV, rule-based + logistic regression for churn, Apriori for basket analysis,
   and live exchange-rate data from the Frankfurter API for forecasting.
 """
 )

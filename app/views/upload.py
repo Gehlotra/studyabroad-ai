@@ -31,8 +31,7 @@ if file is not None:
             before = table_counts()[name]
             n = load_dataframe(name, df, mode)
             after = table_counts()[name]
-        st.success(f"Loaded {n:,} rows into **{LABELS[name]}**. Table now has {after:,} rows (was {before:,}).")
-        st.balloons()
+        st.success(f"Loaded {n:,} rows into {LABELS[name]}. Table now has {after:,} rows (was {before:,}).")
 
 st.divider()
 st.subheader("Current table sizes")

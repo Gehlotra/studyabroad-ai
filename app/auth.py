@@ -12,19 +12,19 @@ from db import get_engine, users
 ITERATIONS = 200_000
 
 
-def hash_password(password: str) -> str:
+def hash_password(password):
     salt = os.urandom(16)
     digest = hashlib.pbkdf2_hmac("sha256", password.encode(), salt, ITERATIONS)
     return f"{salt.hex()}${digest.hex()}"
 
 
-def check_password(password: str, stored: str) -> bool:
+def check_password(password, stored):
     salt_hex, digest_hex = stored.split("$")
     digest = hashlib.pbkdf2_hmac("sha256", password.encode(), bytes.fromhex(salt_hex), ITERATIONS)
     return hmac.compare_digest(digest.hex(), digest_hex)
 
 
-def sign_up(username: str, email: str, password: str):
+def sign_up(username, email, password):
     """Returns an error message, or None if it worked."""
     username, email = username.strip(), email.strip().lower()
     if not re.fullmatch(r"[A-Za-z0-9_.-]{3,50}", username):
@@ -44,7 +44,7 @@ def sign_up(username: str, email: str, password: str):
     return None
 
 
-def log_in(username: str, password: str):
+def log_in(username, password):
     """Returns the user's email if the login is correct, otherwise None."""
     with get_engine().connect() as conn:
         row = conn.execute(select(users.c.EMAIL, users.c.PASSWORD_HASH)
